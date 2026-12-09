@@ -42,3 +42,22 @@ CPU-only torch, time cap 20 min/experiment.
 | 008 | conformal uncertainty (best=007a) | analysis | — | — | per-chemsys cross-conformal: 90% nominal -> **0.900** empirical coverage (width 1.67 V), 80% -> 0.774 (width 1.26 V). Point MAE on dev OOF 0.394, median abs err 0.323, p90 0.836. Intervals wide but honest; suitable for the final report's calibration section. |
 | 009 | equal-weight ensemble (LGBM+GBM+Ridge) on A+B+C+R+V | Voting | 0.3975 +/- 0.021 (R2 0.656) | -0.015 | **ACCEPT 8/10**. New best = **009_abcrv_vote**. Big generalization win: LOFO fluoride 0.921->**0.519**, oxide 0.571, phosphate 0.482, sulfate 0.631, sulfide 0.505 — errors now balanced across families (fluoride no longer dominant). Ensembling a tree booster with a linear model stabilizes the extremes. |
 | 010 | Optuna-tuned LGBM on A+B+C+R+V | LGBM(optuna) | 0.4223 +/- 0.015 | +0.025 | **reject** (0/10). 25-trial TPE search (3-repeat scoring), best params re-run at 10x5: 0.4223, still behind the ensemble. Single-learner tuning cannot match the LGBM+GBM+Ridge blend; confirms 009 is the stopping point. Best stays **009_abcrv_vote**. |
+
+## Final — locked test (evaluated ONCE, after freeze)
+- Best dev model: **009_abcrv_vote** (LGBM+GBM+Ridge on A+B+C+R+V), dev MAE 0.3975.
+- Retrained on all 186 dev rows, evaluated once on the 57-row locked test:
+  **test MAE 0.4454 V, 95% CI [0.376, 0.518], R2 0.727**.
+- Composition baseline (GBM on set A) on same test: MAE 0.5539 V, CI [0.441, 0.672], R2 0.491.
+- **Improvement +0.1085 V.** Test per-family: fluoride 0.358 (n=3), oxide 0.460 (19),
+  phosphate 0.473 (26), sulfate 0.448 (4), sulfide/selenide 0.355 (4).
+- Deliverables: RESULTS.md, reproduce.md, cache/final_test_predictions.csv,
+  cache/final_test_summary.json.
+- Stopping: 10 experiments run (001-010); best frozen; one-shot test done. No
+  further model selection on test.
+
+## Deviations from the original plan
+- Ladder exp 006-010 were adapted for CPU budget and evidence: (006) model sweep,
+  (007) CHGNet energy physics instead of CHGNet re-labeling, (008) conformal
+  calibration, (009) ensemble instead of deep stacking, (010) Optuna. Pretrained
+  GNN end-to-end fine-tuning (orig. 005) was infeasible at 20 min/experiment on
+  CPU and was tested only as frozen-embedding transfer (rejected).
