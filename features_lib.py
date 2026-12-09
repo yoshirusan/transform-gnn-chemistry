@@ -177,6 +177,192 @@ def na_insert(s_host, formula_discharge, n_insert=None):
     except Exception:
         return None
 
+# ------------------------------------------------------------- set R --------
+# Rich structure features: BVS, Ewald electrostatics, Na-site environment,
+# discharge-structure (real or Na-inserted) stats and charge/discharge diffs.
+from pymatgen.analysis.bond_valence import BVAnalyzer, calculate_bv_sum
+from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
+
+_ANION_CHARGE = {"O": -2, "F": -1, "S": -2, "Se": -2, "P": 5, "N": -3, "Cl": -1, "Br": -1}
+
+def _formal_charges(comp):
+    """Na +1, anions from table, TM from oxi-state guesses (fallback +3)."""
+    g = _oxi_guess(comp.formula) or {}
+    q = {}
+    for el in comp.elements:
+        s = el.symbol
+        if s == "Na":
+            q[s] = 1.0
+        elif s in _ANION_CHARGE:
+            q[s] = float(_ANION_CHARGE[s])
+        elif s in TMSET:
+            q[s] = float(g.get(s, 3.0))
+        else:
+            q[s] = float(g.get(s, 0.0))
+    # neutralize
+    tot = sum(q[el.symbol] * comp[el.symbol] for el in comp.elements)
+    if abs(tot) > 1e-6:
+        ntot = sum(abs(comp[el.symbol]) for el in comp.elements)
+        for s in q:
+            q[s] -= tot / max(ntot, 1)
+    return q
+
+def _ewald_per_atom(s, charges, alpha=0.35, gcut=4.5, rcut=10.0):
+    """Ewald lattice energy per atom (eV/atom), tinfoil convention (G=0 dropped).
+
+    Validated on rock-salt NaCl (a=5.64): -4.462 eV/atom, alpha-independent.
+    Convention (mode A): erfc real space + e^{-G^2/4a^2} reciprocal
+    + -(alpha/sqrt(pi)) * sum(q^2) self term.  charges: dict element -> charge (e).
+    """
+    from scipy.special import erfc
+    from scipy.spatial import cKDTree
+    N = len(s)
+    q = np.array([charges.get(site.specie.symbol, 0.0) for site in s])
+    pos = s.cart_coords
+    lat = s.lattice
+    M = lat.matrix
+    rec = np.asarray(lat.reciprocal_lattice.matrix)
+    # --- real space: origin atoms x all periodic images, with 1/2 ---
+    ns = int(np.ceil(rcut / np.min(np.linalg.norm(M, axis=1)))) + 1
+    shifts = np.array([a * M[0] + b * M[1] + c * M[2]
+                       for a in range(-ns, ns + 1)
+                       for b in range(-ns, ns + 1)
+                       for c in range(-ns, ns + 1)])
+    P = (pos[None, :, :] + shifts[:, None, :]).reshape(-1, 3)
+    qP = np.tile(q, len(shifts))
+    tree = cKDTree(P)
+    E_real = 0.0
+    for i in range(N):
+        for j in tree.query_ball_point(pos[i], rcut):
+            r = np.linalg.norm(pos[i] - P[j])
+            if r < 1e-8:
+                continue
+            E_real += q[i] * qP[j] * erfc(alpha * r) / r
+    E_real *= 0.5
+    # --- reciprocal space (vectorized) ---
+    n = int(np.ceil(gcut / np.min(np.linalg.norm(rec, axis=1)))) + 1
+    h = np.arange(-n, n + 1)
+    H, K, L = np.meshgrid(h, h, h, indexing="ij")
+    H, K, L = H.ravel(), K.ravel(), L.ravel()
+    keep = (H != 0) | (K != 0) | (L != 0)
+    G = H[keep, None] * rec[0] + K[keep, None] * rec[1] + L[keep, None] * rec[2]
+    G2 = np.einsum("ij,ij->i", G, G)
+    m = G2 <= gcut * gcut
+    G, G2 = G[m], G2[m]
+    E_rec = 0.0
+    if len(G2):
+        S = np.abs(np.exp(1j * (G @ pos.T)) @ q) ** 2
+        E_rec = (2 * np.pi / lat.volume) * np.sum(np.exp(-G2 / (4 * alpha ** 2)) * S / G2)
+    # --- self term ---
+    E_self = -(alpha / np.sqrt(np.pi)) * np.sum(q ** 2)
+    return (E_real + E_rec + E_self) / N * 14.3996
+
+def _bvs_stats(s, charges):
+    """Bond-valence sums using oxidation states from `charges` (element->q)."""
+    from pymatgen.core import Species
+    out = {"tm": [], "an": [], "tm_mismatch": []}
+    try:
+        sd = s.copy()
+        sd.add_oxidation_state_by_element(
+            {el.symbol: charges[el.symbol] for el in s.composition.elements
+             if el.symbol in charges})
+    except Exception:
+        return out
+    for site in sd:
+        try:
+            nn = sd.get_neighbors(site, 8.0)
+            bvs = calculate_bv_sum(site, nn)
+        except Exception:
+            continue
+        sym = site.specie.symbol
+        if sym in TMSET:
+            out["tm"].append(bvs)
+            try:
+                formal = site.specie.oxi_state
+            except Exception:
+                formal = None
+            if formal:
+                out["tm_mismatch"].append(bvs / formal)
+        elif sym in _ANION_CHARGE:
+            out["an"].append(bvs)
+    return out
+
+def _na_env(s):
+    na = [site for site in s if site.specie.symbol == "Na"]
+    if len(na) == 0:
+        return [np.nan] * 8
+    from scipy.spatial.distance import pdist
+    coords = np.array([x.coords for x in na])
+    if len(na) >= 2:
+        nn = pdist(coords)
+    else:
+        nn = np.array([])
+    cns = []
+    for site in na:
+        nb = [x for x in s.get_neighbors(site, 3.6) if x.specie.symbol in _ANION_CHARGE]
+        cns.append(len(nb))
+    return [len(na), len(na) / len(s),
+            float(nn.mean()) if len(nn) else np.nan, float(nn.min()) if len(nn) else np.nan,
+            float(nn.std()) if len(nn) else np.nan,
+            float(np.mean(cns)), float(np.max(cns)), float(np.std(cns))]
+
+def _basic(s):
+    n = len(s)
+    pf = sum(4 / 3 * np.pi * float(site.specie.atomic_radius or 0) ** 3 for site in s) / s.volume
+    cn, bl = _tm_coord(s)
+    return [s.volume / n, s.density, n, pf,
+            np.mean(cn) if cn else np.nan, np.std(cn) if cn else np.nan,
+            np.mean(bl) if bl else np.nan, np.min(bl) if bl else np.nan]
+
+_RNAMES = None
+def rich_features(docs, df):
+    dis = load_discharge_structures(docs)
+    rows = []
+    names = None
+    for i, d in enumerate(docs):
+        s_ch = _host(d["host_structure"])
+        ch = _formal_charges(Composition(d["formula_charge"]))
+        bvs = _bvs_stats(s_ch, ch)
+        try:
+            ew = _ewald_per_atom(s_ch, ch)
+        except Exception:
+            ew = np.nan
+        try:
+            sga = SpacegroupAnalyzer(s_ch)
+            sg = sga.get_space_group_number()
+            cs = sga.get_crystal_system()
+        except Exception:
+            sg, cs = np.nan, None
+        cs_num = {"cubic": 1, "hexagonal": 2, "trigonal": 3, "tetragonal": 4,
+                  "orthorhombic": 5, "monoclinic": 6, "triclinic": 7}.get(cs, 0)
+        row = (_basic(s_ch)
+               + [np.mean(bvs["tm"]) if bvs["tm"] else np.nan,
+                  np.max(bvs["tm"]) if bvs["tm"] else np.nan,
+                  np.min(bvs["tm"]) if bvs["tm"] else np.nan,
+                  np.mean(bvs["an"]) if bvs["an"] else np.nan,
+                  np.nanmean(bvs["tm_mismatch"]) if bvs["tm_mismatch"] else np.nan]
+               + [ew, sg, cs_num])
+        # discharge side (Na lives here, not in the charge-side framework)
+        s_di, kind = dis[i]
+        if s_di is None:
+            s_di = na_insert(s_ch, d["formula_discharge"])
+            kind = "inserted" if s_di is not None else None
+        if s_di is not None:
+            row += _basic(s_di) + _na_env(s_di) + [1.0 if kind == "real" else 0.0]
+            row += [row[16 + j] - row[j] for j in range(8)]   # delta basic (dis - ch)
+        else:
+            row += [np.nan] * (8 + 8 + 1 + 8)
+        rows.append(row)
+    if names is None:
+        b = ["vol_per_atom", "density", "n_sites", "packing_frac", "tm_cn_mean", "tm_cn_std",
+             "tm_bond_mean", "tm_bond_min"]
+        bv = ["bvs_tm_mean", "bvs_tm_max", "bvs_tm_min", "bvs_an_mean", "bvs_tm_mismatch"]
+        na = [f"na_{k}" for k in ("n", "frac", "nn_mean", "nn_min", "nn_std", "cn_mean", "cn_max", "cn_std")]
+        names = (b + bv + ["ewald_per_atom", "sg_num", "crystal_sys"]
+                 + [f"di_{x}" for x in b] + [f"di_{x}" for x in na] + ["di_real"]
+                 + [f"d_{x}" for x in b])
+    return np.array(rows, float), names
+
 # ------------------------------------------------------------- loaders ------
 def get_features(key):
     df, docs = None, None
@@ -189,6 +375,9 @@ def get_features(key):
     if key == "C":
         _, docs = _load()
         return cached("C_struct", lambda: struct_features(docs))
+    if key == "R":
+        df, docs = _load()
+        return cached("R_rich", lambda: rich_features(docs, df))
     raise KeyError(key)
 
 _loaded = None
