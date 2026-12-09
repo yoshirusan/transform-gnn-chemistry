@@ -363,6 +363,54 @@ def rich_features(docs, df):
                  + [f"d_{x}" for x in b])
     return np.array(rows, float), names
 
+# ------------------------------------------------------------- set G --------
+# Pretrained CHGNet embeddings (charge-side framework).  Frozen weights; purely
+# structure-derived, no voltage/energy label used as input.
+def gnn_features(docs, side="charge"):
+    import warnings
+    warnings.filterwarnings("ignore")
+    from chgnet.model import CHGNet
+    dis = load_discharge_structures(docs) if side == "discharge" else None
+    model = CHGNet.load()
+    model.eval()
+    graphs = []
+    for i, d in enumerate(docs):
+        if side == "discharge":
+            s, kind = dis[i]
+            if s is None:
+                s = na_insert(_host(d["host_structure"]), d["formula_discharge"])
+        else:
+            s = _host(d["host_structure"])
+        graphs.append(None if s is None else model.graph_converter(s))
+    valid = [g for g in graphs if g is not None]
+    outs = model.predict_graph(valid, task="efsm", return_atom_feas=True,
+                               return_crystal_feas=True, batch_size=16) if valid else []
+    it = iter(outs)
+    rows = []
+    for g in graphs:
+        if g is None:
+            rows.append([np.nan] * (64 * 4 + 10))
+            continue
+        o = next(it)
+        cf = np.asarray(o["crystal_fea"], dtype=float).ravel()        # 64
+        af = np.asarray(o["atom_fea"], dtype=float)                    # (n, 64)
+        pooled = np.concatenate([af.mean(0), af.std(0), af.max(0)])    # 192
+        n_at = af.shape[0]
+        e = float(o["e"])
+        site_e = np.asarray(o["site_energy"], dtype=float) if "site_energy" in o else np.array([e])
+        m = np.asarray(o["m"], dtype=float).ravel() if "m" in o else np.array([0.0])
+        scal = [e / n_at, e, site_e.mean(), site_e.std(), site_e.min(), site_e.max(),
+                m.mean(), m.std(), np.abs(m).max() if len(m) else 0.0, n_at]
+        rows.append(np.concatenate([cf, pooled, scal]))
+    names = ([f"gnn_cf{j}" for j in range(64)]
+             + [f"gnn_afmean{j}" for j in range(64)]
+             + [f"gnn_afstd{j}" for j in range(64)]
+             + [f"gnn_afmax{j}" for j in range(64)]
+             + ["gnn_e_per_atom", "gnn_e_tot", "gnn_site_e_mean", "gnn_site_e_std",
+                "gnn_site_e_min", "gnn_site_e_max", "gnn_mag_mean", "gnn_mag_std",
+                "gnn_mag_absmax", "gnn_n_atoms"])
+    return np.array(rows, float), names
+
 # ------------------------------------------------------------- loaders ------
 def get_features(key):
     df, docs = None, None
@@ -378,6 +426,12 @@ def get_features(key):
     if key == "R":
         df, docs = _load()
         return cached("R_rich", lambda: rich_features(docs, df))
+    if key == "G":
+        _, docs = _load()
+        return cached("GNN_charge", lambda: gnn_features(docs, "charge"))
+    if key == "Gd":
+        _, docs = _load()
+        return cached("GNN_discharge", lambda: gnn_features(docs, "discharge"))
     raise KeyError(key)
 
 _loaded = None
