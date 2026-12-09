@@ -1,0 +1,27 @@
+Electrodes raw: 416
+Removed by rule: {'no anion or no transition metal': 74, 'voltage': 30, 'capacity': 2, 'volume change': 0, 'stability': 67, 'missing/invalid': 0}
+Exact duplicates removed: 0
+Electrodes kept: 243  | unique frameworks: 192 | unique chemical systems: 108
+Family counts:
+family
+phosphate           106
+oxide                83
+sulfate              19
+sulfide/selenide     16
+fluoride             14
+other                 5
+Kept stats:
+       average_voltage  capacity_grav  max_delta_volume
+count           243.00         243.00            243.00
+mean              3.21         108.86              0.07
+std               0.92          57.12              0.07
+min               1.13          11.59              0.00
+25%               2.68          65.19              0.02
+50%               3.32          96.52              0.04
+75%               3.88         150.93              0.09
+max               5.00         279.31              0.51
+
+Materials raw: 3503 -> kept: 2477 (stable up to 0.1 eV/atom, has an anion)
+Materials unique chemical systems: 736
+
+Thresholds used: voltage 1.0-5.0 V, capacity 10-400 mAh/g, volume change <= 0.6, energy above hull <= 0.1 eV/atom
