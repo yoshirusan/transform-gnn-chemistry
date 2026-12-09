@@ -1,0 +1,2 @@
+name,model,features,n_dev,mae_mean,mae_std,r2_mean,r2_std,mean_baseline_mae,baseline_name,d_mae_vs_best,n_improved,verdict,lofo,runtime_s,notes,maes_per_repeat
+001_comp_gbm,GBM,49,186,0.5258,0.0264,0.3516,0.0502,0.7229,,,,,fluoride:1.483;oxide:0.629;phosphate:0.654;sulfate:0.657;sulfide/selenide:0.443,8,baseline reproduction: composition-only GBM on dev 80%,0.5582;0.5455;0.5437;0.5336;0.5693;0.5114;0.5059;0.4961;0.5070;0.4878
