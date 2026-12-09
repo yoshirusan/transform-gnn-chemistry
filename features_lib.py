@@ -411,6 +411,44 @@ def gnn_features(docs, side="charge"):
                 "gnn_mag_absmax", "gnn_n_atoms"])
     return np.array(rows, float), names
 
+# ------------------------------------------------------------- set V --------
+# CHGNet charge->discharge energy physics.  Voltage is (minus) the free-energy
+# change per transferred Na; a frozen pretrained GNN gives an independent
+# estimate (NOT the DFT label).  Discharge structure real (MP) or Na-inserted.
+def chgnet_energy_features(docs):
+    import warnings
+    warnings.filterwarnings("ignore")
+    from chgnet.model import CHGNet
+    dis = load_discharge_structures(docs)
+    model = CHGNet.load()
+    model.eval()
+    rows = []
+    for i, d in enumerate(docs):
+        s_ch = _host(d["host_structure"])
+        s_di, kind = dis[i]
+        if s_di is None:
+            s_di = na_insert(s_ch, d["formula_discharge"])
+        if s_di is None:
+            rows.append([np.nan] * 7)
+            continue
+        out = model.predict_graph([model.graph_converter(s_ch), model.graph_converter(s_di)],
+                                  task="em", batch_size=2)
+        e_ch, e_di = float(out[0]["e"]), float(out[1]["e"])
+        n_ch, n_di = len(s_ch), len(s_di)
+        na_ch = s_ch.composition.get("Na", 0.0)
+        na_di = s_di.composition.get("Na", 0.0)
+        n_na = na_di - na_ch
+        dE = e_di - e_ch
+        dE_per_na = dE / n_na if abs(n_na) > 1e-6 else np.nan
+        m_ch = np.asarray(out[0]["m"], float).ravel() if "m" in out[0] else np.array([0.0])
+        m_di = np.asarray(out[1]["m"], float).ravel() if "m" in out[1] else np.array([0.0])
+        rows.append([e_ch / n_ch, e_di / n_di, dE, dE_per_na, n_na,
+                     m_di.mean() - m_ch.mean(),
+                     1.0 if kind == "real" else 0.0])
+    names = ["chg_e_per_atom", "dis_e_per_atom", "dE_total", "dE_per_Na",
+             "n_Na_transferred", "d_magmom", "dis_is_real"]
+    return np.array(rows, float), names
+
 # ------------------------------------------------------------- loaders ------
 def get_features(key):
     df, docs = None, None
@@ -432,6 +470,9 @@ def get_features(key):
     if key == "Gd":
         _, docs = _load()
         return cached("GNN_discharge", lambda: gnn_features(docs, "discharge"))
+    if key == "V":
+        _, docs = _load()
+        return cached("V_phys", lambda: chgnet_energy_features(docs))
     raise KeyError(key)
 
 _loaded = None
