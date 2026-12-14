@@ -1,0 +1,7 @@
+# Experiment 015 · Retrospective allocation of DFT calculations
+
+This exploratory experiment was designed after seeing the voltage results of 014. Its question is whether model scores on a finite structure library can prioritize DFT rechecks. The authors already used computational screening to build that library. Every candidate geometry has already undergone DFT relaxation, so no end-to-end computational saving is measured.
+
+Evaluate all ten mixed-metal systems at 8, 12 (primary), 16 and 24 attempted rechecks per system. Rank all 82 configurations per system, including failed reference calculations, without DFT status, DFT energies or published hull membership. Require x=0 and x=1 candidates. First select the endpoint minima, then greedily add the configuration furthest below the current piecewise linear energy envelope. Fill any remaining budget in ascending predicted energy above the full predicted envelope. Compare the equal-energy mean, CHGNet and MACE against a random endpoint-constrained baseline with 500 repeats per system. Also include a control taking the predicted minimum at evenly spaced available sodium contents before filling duplicate loadings.
+
+Reveal recorded DFT energies only after ranking. Unusable records cost a slot. Report the fraction of reconstructible profiles, error conditional on coverage, and exact DFT ground-state index recall. Keep this recheck experiment separate from fully model-predicted voltages. Use the same integrated absolute profile error as experiment 014 and compare against the full valid DFT library.

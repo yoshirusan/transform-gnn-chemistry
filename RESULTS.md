@@ -1,5 +1,11 @@
 # RESULTS — Na-ion cathode average-voltage prediction
 
+> **Historical results through experiment 010.** See [experiment 011](README.md)
+> for the corrected endpoint calculation. CHGNet reports eV/atom. The legacy
+> V columns are empirical descriptors, not balanced reaction energies. The host
+> may lack charged-state Na, and the insertion heuristic can fail. The archived
+> test numbers below belong only to 009. CHGNet pretraining overlap is unknown.
+
 **Question.** Can structure-aware / pretrained-GNN models beat a composition-only
 baseline for predicting the **DFT-computed average voltage** of Na-ion cathode
 materials, under an honest, leakage-controlled evaluation?

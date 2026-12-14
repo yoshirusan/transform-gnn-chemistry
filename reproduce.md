@@ -1,12 +1,16 @@
 # Reproduce
 
+For the corrected model and Windows environment, use [README.md](README.md).
+The steps below describe the historical experiments only. Experiment 009
+uses the original mis-scaled energy descriptors for comparison.
+
 ## Environment
 - Python 3.12.16 in `~/gnn_env` (created with `uv` on a 3.14 system).
 - Key packages: numpy 2.5.5, pandas 3.1.2, scikit-learn 1.9.1, pymatgen 2026.10.24,
   lightgbm 4.7.0, scipy 1.18.1, optuna 5.1.0, chgnet 0.4.2, torch 2.15.0+cpu.
-- CPU-only (no usable GPU). Install: `uv pip install -r requirements.txt`
-  (or `~/gnn_env/bin/pip install ...`). All computation is deterministic
-  (fixed seeds) except CHGNet, which is used in eval mode (deterministic inference).
+- Historical runs used CPU only. For current pinned dependencies see the README.
+  The original protocol used fixed seeds
+  and CHGNet in evaluation mode.
 
 ## Data (already in repo)
 - `clean_data/na_electrodes_clean.{csv,json}` — 243 electrodes (DFT labels).
@@ -23,19 +27,21 @@ PY=~/gnn_env/bin/python
 #    $PY experiments/000_locked_split.py
 
 # 2. dev-set experiments (writes results.csv + cache/oof/*.csv + cache/features/*)
-$PY experiments/001_baseline.py        # baseline GBM, dev MAE ~0.526
+$PY experiments/001_comp_gbm.py        # baseline GBM, dev MAE ~0.526
 $PY experiments/002_feature_sets.py    # A/B/C/D ladder (reject)
 $PY experiments/003_rich_struct.py     # +rich R features (accept -> MAE ~0.473)
 $PY experiments/004_gnn_embed.py       # frozen CHGNet embeddings (reject)
 $PY experiments/005_gnn_transfer.py    # frozen embeddings + MLP head (reject)
 $PY experiments/006_model_sweep.py     # LGBM/ET/RF (LGBM accept -> ~0.448)
 $PY experiments/007_physics.py         # +CHGNet dE_per_Na (accept -> ~0.412)
-$PY experiments/008_uncertainty.py     # conformal calibration report
+echo 007a_abcrv_lgbm > cache/best.txt
+$PY experiments/008_uncertainty.py     # historical uncertainty diagnostic
 $PY experiments/009_ensemble.py        # LGBM+GBM+Ridge (accept -> ~0.3975) [BEST]
 $PY experiments/010_optuna.py          # tuned LGBM (reject)
 
 # 3. ONE-SHOT locked-test evaluation (touch the test set exactly once):
-$PY experiments/final_eval.py
+# Already run for 009. Do not run for development.
+# $PY experiments/final_eval.py
 #   -> test MAE 0.4454 V, 95% CI [0.376, 0.518], R2 0.727 (best)
 #   -> composition baseline test MAE 0.5539 V
 #   -> cache/final_test_predictions.csv, cache/final_test_summary.json

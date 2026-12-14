@@ -1,0 +1,31 @@
+{
+  "revision": "0c1754861f4a4151f7283ea0c2c2399c95d7c970",
+  "curves": {
+    "Ti": "EES2015_NTO.csv",
+    "Mn": "AFM2018_NMO_charge.csv",
+    "Fe": "AEM2018_NFO.csv",
+    "Co": "AFM2016_NCO.csv",
+    "Ni": "ChemRxiv_NNO.csv",
+    "Mn_Fe": "NM2012_NMF.csv",
+    "Fe_Ni": "JMCA2017_NFN.csv",
+    "Co_Ni": "JMCA2017_NCN.csv",
+    "Mn_Ni": "IC2012_NMN.csv",
+    "Ti_Ni": "CM2016_NTN.csv",
+    "Fe_Co": "AFM2016_NFC.csv"
+  },
+  "sha256": {
+    "AEM2018_NFO.csv": "936380716659f9418ebd39fdb47386b40cd6f686f6f3557070c7728ac665960d",
+    "AFM2016_NCO.csv": "59923f97f9d1ccc6e323ea1d47ad315dc69b027e793e2fe212b5123a1b4274ac",
+    "AFM2016_NFC.csv": "946747a8ecebff7f9a2c905ea9e45bf0d77d9ae0a79ba9239044bc3d04af024e",
+    "AFM2018_NMO_charge.csv": "8a6a4737834ff9faad30a97a809839ad4dc651cd86212f765ceb94840c4e4401",
+    "ChemRxiv_NNO.csv": "5c9ca868392fb1ed2a16ca307932507a0d7fa98b73af6c1149c576680c6e4265",
+    "CM2016_NTN.csv": "ad1a03333a5175a324753b0291bc5898b621b8005ff5018edc035b8467df8549",
+    "doubleTM_dft_tighter.csv": "d613e5bc27765799552d8d6c14b589539a54435d0ec27dc3f483875a2d67c942",
+    "EES2015_NTO.csv": "88afffa202c4028f61cd04aba81fb0d58e23a9adafe0f5200aa65ef11db5dc7b",
+    "IC2012_NMN.csv": "7d6fd1f2f46fe2cc16fde1c7e5c2dab113c1e5ece5b6bfbe3771635537e78daa",
+    "JMCA2017_NCN.csv": "f8279983269ff2ba66e8bf409d337ee7f6b5d365027fa5f6687da42f5a05d9a9",
+    "JMCA2017_NFN.csv": "3ea4748cdeb757471afb3236d169d633f5e6b19c788c811fa9465c02907d9626",
+    "NM2012_NMF.csv": "e2d80cd1ef3bcb8079c334524b6e762f4eee57eb3d02089bf83df296ab2e7bc1",
+    "singleTM_tighter_conv.csv": "c1bfb76f37928a85b1ab399fedab061ae2df70a7b1640c4967d953341cf3ba41"
+  }
+}

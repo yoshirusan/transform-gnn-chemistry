@@ -1,0 +1,10 @@
+# Preserve the experiment manifest checksums on Windows and Unix.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# This pinned input manifest was hashed with CRLF bytes.
+experiments/profile_sources.json -text
+*.csv text eol=lf
+*.lock text eol=lf
+*.svg text eol=lf
+*.png binary

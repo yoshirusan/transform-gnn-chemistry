@@ -1,0 +1,490 @@
+key,material_id,formula,present,id_hit,candidate_id,candidate_and_formula,formula_hit,any_volume_rel_diff,candidate_volume_rel_diff
+dev_0_charge,mp-aaabfsoj,K2MnF6,True,False,mp-bfsoj,True,True,0.0,0.0
+dev_0_discharge,mp-aaacjkrb,K2NaMnF6,True,False,mp-cjkrb,True,True,0.0,0.0
+dev_1_charge,mp-aaabilao,K2NiF6,True,False,mp-bilao,True,True,0.0,0.0
+dev_1_discharge,mp-aaabfrpt,K2NaNiF6,True,False,mp-bfrpt,True,True,0.0,0.0
+dev_2_charge,mp-aaacoyhp,MnF3,True,False,mp-coyhp,True,True,0.0,0.0
+dev_2_discharge,mp-aaabfwtu,NaMnF3,True,False,mp-bfwtu,True,True,0.0591927135517929,0.0591927135517929
+dev_3_charge,mp-aaabxacc,MnPO4F,True,False,mp-bxacc,True,True,0.0,0.0
+dev_3_discharge,mp-aaabfrce,Na2MnPO4F,True,False,mp-bfrce,True,True,0.0,0.0
+dev_4_charge,mp-aaabftpv,Rb2MnF6,True,False,mp-bftpv,True,True,0.0,0.0
+dev_4_discharge,mp-aaabftnm,Rb2NaMnF6,True,False,mp-bftnm,True,True,0.0,0.0
+dev_5_charge,mp-aaabcsso,NaMoF6,False,False,mp-bcsso,True,True,,
+dev_5_discharge,mp-aaaclewd,Na3MoF6,False,False,mp-clewd,True,True,,
+dev_6_charge,mp-aaackqzl,VF5,True,False,mp-ckqzl,True,True,0.0,0.0
+dev_6_discharge,mp-aaacltzi,Na2VF5,True,False,mp-cltzi,True,True,0.03163388271931389,0.03163388271931389
+dev_7_charge,mp-aaabwkuj,VF4,True,False,mp-bwkuj,True,True,0.0,0.0
+dev_7_discharge,mp-aaaabaqh,NaVF4,True,False,mp-baqh,True,True,0.07919986967580317,0.07919986967580317
+dev_8_charge,mp-aaabreyb,VF3,True,False,mp-breyb,True,True,0.0,0.0
+dev_8_discharge,mp-aaacltya,NaVF3,True,False,mp-cltya,True,True,0.033389757315279045,0.033389757315279045
+dev_9_charge,mp-aaaabllm,Fe(PO3)3,True,False,mp-bllm,True,True,0.0,0.0
+dev_9_discharge,mp-aaabrmix,NaFe(PO3)3,True,False,mp-brmix,True,True,0.0,0.0
+dev_10_charge,mp-aaabdayx,Fe7(PO4)6,True,False,mp-bdayx,True,True,0.0,0.0
+dev_10_discharge,mp-aaacqorx,NaFe7(PO4)6,True,False,mp-cqorx,True,True,0.0,0.0
+dev_11_charge,mp-aaaabnik,Fe2(PO4)3,True,False,mp-bnik,True,True,0.0,0.0
+dev_11_discharge,mp-aaaabbjh,Na4Fe2(PO4)3,True,False,mp-bbjh,True,True,0.0,0.0
+dev_12_charge,mp-aaaabnhu,FeP2O7,True,False,mp-bnhu,True,True,0.0,0.0
+dev_12_discharge,mp-aaaabbuc,NaFeP2O7,True,False,mp-bbuc,True,True,0.0,0.0
+dev_13_charge,mp-aaabfrng,NaFe3(PO4)3,True,False,mp-bfrng,True,True,0.0,0.0
+dev_13_discharge,mp-aaabfure,Na2Fe3(PO4)3,True,False,mp-bfure,True,True,0.0,0.0
+dev_14_charge,mp-aaabsejg,FePO4,True,False,mp-bsejg,True,True,0.0,0.0
+dev_14_discharge,mp-aaaabclm,NaFePO4,True,False,mp-bclm,True,True,0.009716261790380987,0.009716261790380987
+dev_15_charge,mp-aaaabedd,FePO4,True,False,mp-bedd,True,True,0.0,0.0
+dev_15_discharge,mp-aaabqlpm,NaFePO4,True,False,mp-bqlpm,True,True,0.005009184847070691,0.00937760897002804
+dev_16_charge,mp-aaacpazp,Fe7(PO4)8,True,False,mp-cpazp,True,True,0.0,0.0
+dev_16_discharge,mp-aaabrgqx,Na8Fe7(PO4)8,True,False,mp-brgqx,True,True,0.0,0.0
+dev_17_charge,mp-aaaabllf,FePO4,True,False,mp-bllf,True,True,0.0,0.0
+dev_17_discharge,mp-aaabqwxk,NaFePO4,True,False,mp-bqwxk,True,True,0.0,0.0
+dev_18_charge,mp-aaabsdcm,Ti3Fe(PO4)6,True,False,mp-bsdcm,True,True,0.0,0.0
+dev_18_discharge,mp-aaabrzhj,Na2Ti3Fe(PO4)6,True,False,mp-brzhj,True,True,0.0,0.0
+dev_19_charge,mp-aaabfbke,Cr3O8,True,False,mp-bfbke,True,True,0.0002214531125622754,0.0002214531125622754
+dev_19_discharge,mp-aaaabcno,NaCr3O8,True,False,mp-bcno,True,True,0.0003916375024302088,0.0003916375024302088
+dev_20_charge,mp-aaaewivk,Cr3O8,True,False,mp-ewivk,False,True,0.002081392759576861,
+dev_20_discharge,mp-aaackrtv,NaCr3O8,True,False,mp-ckrtv,True,True,0.0,0.0
+dev_21_charge,mp-aaadbizw,CrO2,True,False,mp-dbizw,True,True,4.440892098500626e-16,4.440892098500626e-16
+dev_21_discharge,mp-aaabrghg,NaCr4O8,True,False,mp-brghg,True,True,0.0,0.0
+dev_22_charge,mp-aaaabnjm,Cr2(PO4)3,True,False,mp-bnjm,True,True,0.0,0.0
+dev_22_discharge,mp-aaacrmqw,Na3Cr2(PO4)3,True,False,mp-crmqw,True,True,0.0,0.0
+dev_23_charge,mp-aaabcrzv,Cr2(PO4)3,True,False,mp-bcrzv,True,True,0.0,0.0
+dev_23_discharge,mp-aaabrhve,Na7Cr4(PO4)6,True,False,mp-brhve,True,True,0.0,0.0
+dev_24_charge,mp-aaaabndq,CrP2O7,True,False,mp-bndq,True,True,4.440892098500626e-16,4.440892098500626e-16
+dev_24_discharge,mp-aaaaazji,NaCrP2O7,True,False,mp-zji,True,True,0.0,0.0
+dev_25_charge,mp-aaacrmwe,Na2(CrSe2)3,True,False,mp-crmwe,True,True,0.0012580549977175837,0.0012580549977175837
+dev_25_discharge,mp-aaaaaeye,NaCrSe2,True,False,mp-eye,True,True,0.008774741571819011,0.008774741571819011
+dev_26_charge,mp-aaabftie,Cs2MnF6,True,False,mp-bftie,True,True,0.0,0.0
+dev_26_discharge,mp-aaabfnzi,Cs2NaMnF6,True,False,mp-bfnzi,True,True,0.0,0.0
+dev_27_charge,mp-aaabngpp,Cs2NiF6,True,False,mp-bngpp,True,True,0.0,0.0
+dev_27_discharge,mp-aaaclgxj,Cs2NaNiF6,True,False,mp-clgxj,True,True,0.0,0.0
+dev_28_charge,mp-aaabrzqe,V3Fe2CuO12,True,False,mp-brzqe,True,True,0.0,0.0
+dev_28_discharge,mp-aaacouba,NaV3Fe2CuO12,True,False,mp-couba,True,True,0.0,0.0
+dev_29_charge,mp-aaabrbxd,Ti3Nb(CuO4)3,True,False,mp-brbxd,True,True,0.0,0.0
+dev_29_discharge,mp-aaacrmbk,NaTi3Nb(CuO4)3,True,False,mp-crmbk,True,True,0.0,0.0
+dev_30_charge,mp-aaabqvho,Na5Cu7O13,False,False,mp-bqvho,True,True,,
+dev_30_discharge,mp-aaabrckx,Na7Cu7O13,True,False,mp-brckx,True,True,0.0,0.0
+dev_31_charge,mp-aaabqylq,NaCuO2,True,False,mp-bqylq,True,True,0.0,0.0
+dev_31_discharge,mp-aaabqyfd,Na2CuO2,True,False,mp-bqyfd,True,True,0.0,0.0
+dev_32_charge,mp-aaacnhth,Cu3O4,True,False,mp-cnhth,True,True,0.0,0.0
+dev_32_discharge,mp-aaabrenz,Na(Cu3O4)2,True,False,mp-brenz,True,True,0.03717813290739058,0.03717813290739058
+dev_33_charge,mp-aaacyosg,Ti4(CuO4)3,True,False,mp-cyosg,True,True,2.824986125027351e-07,2.824986125027351e-07
+dev_33_discharge,mp-aaacqvyn,NaTi4(CuO4)3,True,False,mp-cqvyn,True,True,0.0,0.0
+dev_34_charge,mp-aaabravq,Na2FeBAsO7,True,False,mp-bravq,True,True,0.0,0.0
+dev_34_discharge,mp-aaabrxcz,Na3FeBAsO7,True,False,mp-brxcz,True,True,0.0,0.0
+dev_35_charge,mp-aaabrwue,Na2MnBAsO7,True,False,mp-brwue,True,True,0.0,0.0
+dev_35_discharge,mp-aaabrwev,Na3MnBAsO7,True,False,mp-brwev,True,True,0.0,0.0
+dev_36_charge,mp-aaabsjmq,Na5Co2As(CO4)4,True,False,mp-bsjmq,True,True,1.3419811928372383e-09,1.3419811928372383e-09
+dev_36_discharge,mp-aaabrxgx,Na6Co2As(CO4)4,True,False,mp-brxgx,True,True,1.0275253092828507e-08,1.0275253092828507e-08
+dev_37_charge,mp-aaabryge,NaCoAsCO7,True,False,mp-bryge,True,True,0.0,0.0
+dev_37_discharge,mp-aaabrztp,Na3CoAsCO7,True,False,mp-brztp,True,True,1.3185075586896744e-07,1.3185075586896744e-07
+dev_38_charge,mp-aaabrwds,Na4Cr2As(CO4)4,True,False,mp-brwds,True,True,0.0,0.0
+dev_38_discharge,mp-aaabrwed,Na6Cr2As(CO4)4,True,False,mp-brwed,True,True,0.0,0.0
+dev_39_charge,mp-aaabrzsc,NaCrAsCO7,True,False,mp-brzsc,True,True,0.0,0.0
+dev_39_discharge,mp-aaabrwuj,Na2CrAsCO7,True,False,mp-brwuj,True,True,1.713082322263304e-05,1.713082322263304e-05
+dev_40_charge,mp-aaabrwpc,Na2CuAsCO7,True,False,mp-brwpc,True,True,0.0,0.0
+dev_40_discharge,mp-aaabrygf,Na3CuAsCO7,True,False,mp-brygf,True,True,0.0,0.0
+dev_41_charge,mp-aaabrwgz,NaFeAsCO7,True,False,mp-brwgz,True,True,0.0,0.0
+dev_41_discharge,mp-aaabrwtk,Na3FeAsCO7,True,False,mp-brwtk,True,True,0.06371349622644784,0.06371349622644784
+dev_42_charge,mp-aaabslei,Na4Fe2As(CO4)4,True,False,mp-bslei,True,True,0.0,0.0
+dev_42_discharge,mp-aaabryia,Na6Fe2As(CO4)4,True,False,mp-bryia,True,True,0.0,0.0
+dev_43_charge,mp-aaabryvn,Na2NiAsCO7,True,False,mp-bryvn,True,True,0.0,0.0
+dev_43_discharge,mp-aaabrwlo,Na3NiAsCO7,True,False,mp-brwlo,True,True,0.0013543921380241297,0.0013543921380241297
+dev_44_charge,mp-aaabrwvj,Na5Ni2As(CO4)4,True,False,mp-brwvj,True,True,0.0,0.0
+dev_44_discharge,mp-aaabsmih,Na6Ni2As(CO4)4,True,False,mp-bsmih,True,True,1.67321660526909e-07,1.67321660526909e-07
+dev_45_charge,mp-aaabsbin,NaVAsCO7,True,False,mp-bsbin,True,True,0.0,0.0
+dev_45_discharge,mp-aaabrwyg,Na3VAsCO7,True,False,mp-brwyg,True,True,0.00041745765963696613,0.00041745765963696613
+dev_46_charge,mp-aaabdbol,MnAsO4,True,False,mp-bdbol,True,True,9.469810071771612e-05,9.469810071771612e-05
+dev_46_discharge,mp-aaaabalo,NaMnAsO4,True,False,mp-balo,True,True,0.0,0.0
+dev_47_charge,mp-aaabrwso,Na2CuBSO7,True,False,mp-brwso,True,True,0.0,0.0
+dev_47_discharge,mp-aaabrwfz,Na3CuBSO7,True,False,mp-brwfz,True,True,0.0,0.0
+dev_48_charge,mp-aaabrbbl,Na2FeBPO7,True,False,mp-brbbl,True,True,0.0,0.0
+dev_48_discharge,mp-aaabratm,Na3FeBPO7,True,False,mp-bratm,True,True,0.0,0.0
+dev_49_charge,mp-aaabrsyt,Na2MnBPO7,True,False,mp-brsyt,True,True,0.0,0.0
+dev_49_discharge,mp-aaabrsyo,Na3MnBPO7,True,False,mp-brsyo,True,True,0.0,0.0
+dev_50_charge,mp-aaabrwti,Na2MnBSO7,True,False,mp-brwti,True,True,0.0,0.0
+dev_50_discharge,mp-aaabrzua,Na3MnBSO7,True,False,mp-brzua,True,True,0.0,0.0
+dev_51_charge,mp-aaabrsxu,Na2VBPO7,True,False,mp-brsxu,True,True,0.0,0.0
+dev_51_discharge,mp-aaabrbkd,Na3VBPO7,True,False,mp-brbkd,True,True,0.0,0.0
+dev_52_charge,mp-aaaablif,Ba2(CuO2)3,True,False,mp-blif,True,True,0.0,0.0
+dev_52_discharge,mp-aaaaajpw,Ba2Na(CuO2)3,True,False,mp-jpw,True,True,0.0,0.0
+dev_53_charge,mp-aaacqrvx,Cs2MoBr6,True,False,mp-cqrvx,True,True,0.0,0.0
+dev_53_discharge,mp-aaaclgsk,Cs2NaMoBr6,False,False,mp-clgsk,True,True,,
+dev_54_charge,mp-aaacqprh,Rb2MoBr6,True,False,mp-cqprh,True,True,0.0,0.0
+dev_54_discharge,mp-aaaclfbj,Rb2NaMoBr6,False,False,mp-clfbj,True,True,,
+dev_55_charge,mp-aaackrry,NaCoPCO7,True,False,mp-ckrry,True,True,0.0,0.0
+dev_55_discharge,mp-aaabrwlw,Na3CoPCO7,True,False,mp-brwlw,True,True,0.0005148628339685102,0.0005148628339685102
+dev_56_charge,mp-aaabrwwf,Na4Co2P(CO4)4,True,False,mp-brwwf,True,True,0.0,0.0
+dev_56_discharge,mp-aaabrwja,Na6Co2P(CO4)4,True,False,mp-brwja,True,True,0.0,0.0
+dev_57_charge,mp-aaacoyfi,Na4Co2C4SO16,True,False,mp-coyfi,True,True,5.622956766870857e-09,5.622956766870857e-09
+dev_57_discharge,mp-aaabskci,Na6Co2C4SO16,True,False,mp-bskci,True,True,0.0400100997067514,0.0400100997067514
+dev_58_charge,mp-aaabrwgy,NaCoCSO7,True,False,mp-brwgy,True,True,0.0,0.0
+dev_58_discharge,mp-aaabryev,Na2CoCSO7,True,False,mp-bryev,True,True,0.00017256087168504575,0.00017256087168504575
+dev_59_charge,mp-aaabrulz,NaCrPCO7,True,False,mp-brulz,True,True,0.0,0.0
+dev_59_discharge,mp-aaabruni,Na3CrPCO7,True,False,mp-bruni,True,True,0.0,0.0
+dev_60_charge,mp-aaabsntl,Na4Cr2P(CO4)4,True,False,mp-bsntl,True,True,0.0,0.0
+dev_60_discharge,mp-aaabrvwm,Na6Cr2P(CO4)4,True,False,mp-brvwm,True,True,0.0,0.0
+dev_61_charge,mp-aaabryez,Na2CrSiCO7,True,False,mp-bryez,True,True,0.0,0.0
+dev_61_discharge,mp-aaabrwoj,Na3CrSiCO7,True,False,mp-brwoj,True,True,8.230756409766116e-09,8.230756409766116e-09
+dev_62_charge,mp-aaabryew,NaCuCSO7,True,False,mp-bryew,True,True,0.0,0.0
+dev_62_discharge,mp-aaabrzcg,Na3CuCSO7,True,False,mp-brzcg,True,True,0.0,0.0
+dev_63_charge,mp-aaabsipa,Na4Cu2C4SO16,True,False,mp-bsipa,True,True,0.0,0.0
+dev_63_discharge,mp-aaabskrt,Na6Cu2C4SO16,True,False,mp-bskrt,True,True,0.0,0.0
+dev_64_charge,mp-aaabrabz,Li2FePCO7,True,False,mp-brabz,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_64_discharge,mp-aaabrwfc,NaLi2FePCO7,False,False,mp-brwfc,True,True,,
+dev_65_charge,mp-aaabraqn,Li3Fe2P2(CO7)2,True,False,mp-braqn,True,True,0.0,0.0
+dev_65_discharge,mp-aaacoyeh,Na3Li3Fe2P2(CO7)2,False,False,mp-coyeh,True,True,,
+dev_66_charge,mp-aaabrarn,Li2FePCO7,True,False,mp-brarn,True,True,2.4928167950521996e-05,2.4928167950521996e-05
+dev_66_discharge,mp-aaabrasm,NaLi2FePCO7,False,False,mp-brasm,True,True,,
+dev_67_charge,mp-aaabrtcz,Li5Fe2P2(CO7)2,True,False,mp-brtcz,True,True,0.0,0.0
+dev_67_discharge,mp-aaackrko,NaLi5Fe2P2(CO7)2,False,False,mp-ckrko,True,True,,
+dev_68_charge,mp-aaabrukw,Na3Fe2P(CO4)4,True,False,mp-brukw,True,True,0.0,0.0
+dev_68_discharge,mp-aaabslag,Na6Fe2P(CO4)4,True,False,mp-bslag,True,True,1.9459652933484506e-07,1.9459652933484506e-07
+dev_69_charge,mp-aaabrunh,NaFePCO7,True,False,mp-brunh,True,True,0.0,0.0
+dev_69_discharge,mp-aaaabgtj,Na3FePCO7,True,False,mp-bgtj,True,True,0.0,0.0
+dev_70_charge,mp-aaacoygj,Na2FePCO7,True,False,mp-coygj,True,True,0.0,0.0
+dev_70_discharge,mp-aaacoyps,Na5Fe2P2(CO7)2,True,False,mp-coyps,True,True,0.0,0.0
+dev_71_charge,mp-aaabrsgc,Na2FePCO7,True,False,mp-brsgc,True,True,0.0,0.0
+dev_71_discharge,mp-aaabrfgt,Na5Fe2P2(CO7)2,True,False,mp-brfgt,True,True,0.0,0.0
+dev_72_charge,mp-aaabruit,Na2FePCO7,True,False,mp-bruit,True,True,0.0,0.0
+dev_72_discharge,mp-aaacoyed,Na5Fe2P2(CO7)2,True,False,mp-coyed,True,True,0.0,0.0
+dev_73_charge,mp-aaabryaa,Na2Fe2C4SO16,True,False,mp-bryaa,True,True,0.0,0.0
+dev_73_discharge,mp-aaaabfyk,Na6Fe2C4SO16,True,False,mp-bfyk,True,True,0.0,0.0
+dev_74_charge,mp-aaacpazq,FeCSO7,True,False,mp-cpazq,True,True,0.0,0.0
+dev_74_discharge,mp-aaabrwte,Na2FeCSO7,True,False,mp-brwte,True,True,0.0,0.0
+dev_75_charge,mp-aaaablpg,LiMnPCO7,True,False,mp-blpg,True,True,0.0,0.0
+dev_75_discharge,mp-aaabrgim,NaLiMnPCO7,False,False,mp-brgim,True,True,,
+dev_76_charge,mp-aaabqxwi,Li2MnPCO7,True,False,mp-bqxwi,True,True,4.440892098500626e-16,4.440892098500626e-16
+dev_76_discharge,mp-aaabrwpj,NaLi2MnPCO7,False,False,mp-brwpj,True,True,,
+dev_77_charge,mp-aaabraqp,Li3Mn2P2(CO7)2,True,False,mp-braqp,True,True,0.0,0.0
+dev_77_discharge,mp-aaabsbim,Na3Li3Mn2P2(CO7)2,False,False,mp-bsbim,True,True,,
+dev_78_charge,mp-aaabrter,Li3Mn2P2(CO7)2,True,False,mp-brter,True,True,0.0,0.0
+dev_78_discharge,mp-aaabrwhn,Na3Li3Mn2P2(CO7)2,False,False,mp-brwhn,True,True,,
+dev_79_charge,mp-aaabrtjm,Li5Mn2P2(CO7)2,True,False,mp-brtjm,True,True,0.0,0.0
+dev_79_discharge,mp-aaabsaor,NaLi5Mn2P2(CO7)2,False,False,mp-bsaor,True,True,,
+dev_80_charge,mp-aaackrre,NaMnPCO7,True,False,mp-ckrre,True,True,0.0,0.0
+dev_80_discharge,mp-aaabrugv,Na5Mn2P2(CO7)2,True,False,mp-brugv,True,True,0.0,0.0
+dev_81_charge,mp-aaabrsdn,Na2MnPCO7,True,False,mp-brsdn,True,True,0.0,0.0
+dev_81_discharge,mp-aaabrujo,Na5Mn2P2(CO7)2,True,False,mp-brujo,True,True,0.0,0.0
+dev_82_charge,mp-aaabrugz,NaMnPCO7,True,False,mp-brugz,True,True,0.0,0.0
+dev_82_discharge,mp-aaacoyfz,Na2MnPCO7,True,False,mp-coyfz,True,True,0.0,0.0
+dev_83_charge,mp-aaabrhtw,NaMnPCO7,True,False,mp-brhtw,True,True,0.0,0.0
+dev_83_discharge,mp-aaaabcmv,Na3MnPCO7,True,False,mp-bcmv,True,True,0.0,0.0
+dev_84_charge,mp-aaacoyfv,Na2MnPCO7,True,False,mp-coyfv,True,True,0.0,0.0
+dev_84_discharge,mp-aaacoyuf,Na5Mn2P2(CO7)2,True,False,mp-coyuf,True,True,0.0,0.0
+dev_85_charge,mp-aaabsntx,Na4Mn2P(CO4)4,True,False,mp-bsntx,True,True,0.0,0.0
+dev_85_discharge,mp-aaabsknu,Na6Mn2P(CO4)4,True,False,mp-bsknu,True,True,0.0,0.0
+dev_86_charge,mp-aaacoyfy,Na2MnPCO7,True,False,mp-coyfy,True,True,0.0,0.0
+dev_86_discharge,mp-aaabrujh,Na5Mn2P2(CO7)2,True,False,mp-brujh,True,True,0.0,0.0
+dev_87_charge,mp-aaabrwkm,Na2MnSiCO7,True,False,mp-brwkm,True,True,0.0,0.0
+dev_87_discharge,mp-aaabryef,Na3MnSiCO7,True,False,mp-bryef,True,True,0.0004778457190526275,0.0004778457190526275
+dev_88_charge,mp-aaacoyez,Na3Ni2P2(CO7)2,True,False,mp-coyez,True,True,0.010666037443848975,0.08127381316015048
+dev_88_discharge,mp-aaackrtj,Na5Ni2P2(CO7)2,True,False,mp-ckrtj,True,True,0.0,0.0
+dev_89_charge,mp-aaacoyff,Na3Ni2P2(CO7)2,True,False,mp-coyff,True,True,0.0,0.0
+dev_89_discharge,mp-aaabscde,Na5Ni2P2(CO7)2,True,False,mp-bscde,True,True,0.0,0.0
+dev_90_charge,mp-aaabshuj,Na4Ni2P(CO4)4,True,False,mp-bshuj,True,True,0.0,0.0
+dev_90_discharge,mp-aaabslek,Na6Ni2P(CO4)4,True,False,mp-bslek,True,True,1.8211183705485467e-07,1.8211183705485467e-07
+dev_91_charge,mp-aaabsbzq,Na3Ni2P2(CO7)2,True,False,mp-bsbzq,True,True,0.0,0.0
+dev_91_discharge,mp-aaabrwmq,Na3NiPCO7,True,False,mp-brwmq,True,True,0.0,0.0
+dev_92_charge,mp-aaabxcti,NaNiCSO7,True,False,mp-bxcti,True,True,0.0,0.0
+dev_92_discharge,mp-aaabrszm,Na2NiCSO7,True,False,mp-brszm,True,True,0.00018131987681369033,0.00018131987681369033
+dev_93_charge,mp-aaabwkvv,Na4Ni2C4SO16,True,False,mp-bwkvv,True,True,0.0,0.0
+dev_93_discharge,mp-aaabsefs,Na6Ni2C4SO16,True,False,mp-bsefs,True,True,0.0,0.0
+dev_94_charge,mp-aaabrukq,NaVPCO7,True,False,mp-brukq,True,True,0.0,0.0
+dev_94_discharge,mp-aaabruls,Na3VPCO7,True,False,mp-bruls,True,True,0.0,0.0
+dev_95_charge,mp-aaabsntp,Na4V2P(CO4)4,True,False,mp-bsntp,True,True,0.0,0.0
+dev_95_discharge,mp-aaabshpo,Na6V2P(CO4)4,True,False,mp-bshpo,True,True,0.0,0.0
+dev_96_charge,mp-aaabwkwp,Na4V2C4SO16,True,False,mp-bwkwp,True,True,0.0,0.0
+dev_96_discharge,mp-aaabwkoy,Na6V2C4SO16,True,False,mp-bwkoy,True,True,0.0,0.0
+dev_97_charge,mp-aaabryhj,NaVCSO7,True,False,mp-bryhj,True,True,0.0,0.0
+dev_97_discharge,mp-aaabrxyo,Na2VCSO7,True,False,mp-brxyo,True,True,2.5294021210875428e-08,2.5294021210875428e-08
+dev_98_charge,mp-aaabsksb,Ca9Co(PO4)7,True,False,mp-bsksb,True,True,0.0,0.0
+dev_98_discharge,mp-aaabfzzn,NaCa9Co(PO4)7,True,False,mp-bfzzn,True,True,0.0,0.0
+dev_99_charge,mp-aaacoqgw,CaFe2(SiO3)4,True,False,mp-coqgw,True,True,0.0,0.0
+dev_99_discharge,mp-aaabnnyo,NaCaFe2(SiO3)4,True,False,mp-bnnyo,True,True,0.0,0.0
+dev_100_charge,mp-aaabgmre,Cs2MoCl6,True,False,mp-bgmre,True,True,0.0,0.0
+dev_100_discharge,mp-aaaclgdm,Cs2NaMoCl6,False,False,mp-clgdm,True,True,,
+dev_101_charge,mp-aaacqrvq,Rb2VCl6,True,False,mp-cqrvq,True,True,0.0,0.0
+dev_101_discharge,mp-aaacqree,Rb2NaVCl6,True,False,mp-cqree,True,True,0.0,0.0
+dev_102_charge,mp-aaabfxsg,Rb2CoF6,True,False,mp-bfxsg,True,True,0.0,0.0
+dev_102_discharge,mp-aaabfvtr,Rb2NaCoF6,True,False,mp-bfvtr,True,True,0.0,0.0
+dev_103_charge,mp-aaacpbgj,CoH8(SO6)2,True,False,mp-cpbgj,True,True,0.0,0.0
+dev_103_discharge,mp-aaaabjbd,Na2CoH8(SO6)2,True,False,mp-bjbd,True,True,0.0,0.0
+dev_104_charge,mp-aaacuktx,CoO2,True,False,mp-cuktx,True,True,0.0010567922813663477,0.0010567922813663477
+dev_104_discharge,mp-aaacrmic,NaCoO2,True,False,mp-crmic,True,True,0.0,0.0
+dev_105_charge,mp-aaacupmn,CoO2,True,False,mp-cupmn,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_105_discharge,mp-aaabxjhz,NaCoO2,True,False,mp-bxjhz,True,True,0.04234788070125162,0.04234788070125162
+dev_106_charge,mp-aaaablio,CoO2,True,False,mp-blio,True,True,0.0,0.0
+dev_106_discharge,mp-aaaabbzt,NaCoO2,True,False,mp-bbzt,True,True,0.04749176868543725,0.04749176868543725
+dev_107_charge,mp-aaabrgjk,Na4CoO4,True,False,mp-brgjk,True,True,0.0,0.0
+dev_107_discharge,mp-aaaabgge,Na5CoO4,True,False,mp-bgge,True,True,0.049035109864664195,0.049035109864664195
+dev_108_charge,mp-aaabwjlh,CoPO4,True,False,mp-bwjlh,True,True,0.0,0.0
+dev_108_discharge,mp-aaabmxmz,NaCoPO4,True,False,mp-bmxmz,True,True,0.0,0.0
+dev_109_charge,mp-aaaabljy,Co2P3O10,True,False,mp-bljy,True,True,0.0,0.0
+dev_109_discharge,mp-aaabrfuh,NaCo2P3O10,True,False,mp-brfuh,True,True,0.0,0.0
+dev_110_charge,mp-aaaabnkw,CoP2O7,True,False,mp-bnkw,True,True,0.0,0.0
+dev_110_discharge,mp-aaacfous,Na2CoP2O7,True,False,mp-cfous,True,True,0.0,0.0
+dev_111_charge,mp-aaabcrsk,CoPO4,True,False,mp-bcrsk,True,True,0.0,0.0
+dev_111_discharge,mp-aaabsdsw,NaCoPO4,True,False,mp-bsdsw,True,True,0.0,0.0
+dev_112_charge,mp-aaabesyv,CoPO4,True,False,mp-besyv,True,True,0.0,0.0
+dev_112_discharge,mp-aaabgaoa,NaCoPO4,True,False,mp-bgaoa,True,True,0.0,0.0
+dev_113_charge,mp-aaachjmd,Mn(GeO3)2,True,False,mp-chjmd,True,True,0.0,0.0
+dev_113_discharge,mp-aaackxoe,NaMn(GeO3)2,True,False,mp-ckxoe,True,True,1.324300459293326e-07,1.324300459293326e-07
+dev_114_charge,mp-aaachjex,V(GeO3)2,True,False,mp-chjex,True,True,0.0011839204936247016,0.0011839204936247016
+dev_114_discharge,mp-aaabftnk,NaV(GeO3)2,True,False,mp-bftnk,True,True,6.546822173270073e-08,6.546822173270073e-08
+dev_115_charge,mp-aaabryzu,MnH4(SO5)2,True,False,mp-bryzu,True,True,0.0,0.0
+dev_115_discharge,mp-aaacqbnp,Na2MnH4(SO5)2,True,False,mp-cqbnp,True,True,0.0,0.0
+dev_116_charge,mp-aaackris,NiH12(SO7)2,True,False,mp-ckris,True,True,0.0,0.0
+dev_116_discharge,mp-aaabexbk,Na2NiH12(SO7)2,True,False,mp-bexbk,True,True,0.0,0.0
+dev_117_charge,mp-aaacfbci,MgMn2O4,True,False,mp-cfbci,True,True,0.0,0.0
+dev_117_discharge,mp-aaaewdxp,NaMgMn2O4,True,False,mp-ewdxp,False,False,,
+dev_118_charge,mp-aaadbdkd,MgMn4O8,True,False,mp-dbdkd,True,True,0.0,0.0
+dev_118_discharge,mp-aaaewuqm,NaMgMn4O8,True,False,mp-ewuqm,False,False,,
+dev_119_charge,mp-aaaewvot,Na2Mg(NiO2)5,True,False,mp-ewvot,False,False,,
+dev_119_discharge,mp-aaaewwvm,Na4Mg(NiO2)5,True,False,mp-ewwvm,False,False,,
+dev_120_charge,mp-aaaablkd,MnO2,True,False,mp-blkd,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_120_discharge,mp-aaabrfov,NaMnO2,True,False,mp-brfov,True,True,0.0,0.0
+dev_121_charge,mp-aaabsicv,Na10Mn2O9,True,False,mp-bsicv,True,True,0.0,0.0
+dev_121_discharge,mp-aaaabouj,Na14Mn2O9,True,False,mp-bouj,True,True,0.05172844660041709,0.05172844660041709
+dev_122_charge,mp-aaaabcpi,MnO2,True,False,mp-bcpi,True,True,0.0,0.0
+dev_122_discharge,mp-aaacfveu,NaMnO2,True,False,mp-cfveu,True,True,0.0,0.0
+dev_123_charge,mp-aaabrabw,Na4MnO4,True,False,mp-brabw,True,True,0.0,0.0
+dev_123_discharge,mp-aaaabpva,Na5MnO4,True,False,mp-bpva,True,True,0.07292078404072022,0.07292078404072022
+dev_124_charge,mp-aaaczbgg,MnO2,True,False,mp-czbgg,True,True,0.0,0.0
+dev_124_discharge,mp-aaabewvm,NaMn2O4,True,False,mp-bewvm,True,True,0.010289109760248216,0.010289109760248216
+dev_125_charge,mp-aaaablpw,MnO2,True,False,mp-blpw,True,True,0.0,0.0
+dev_125_discharge,mp-aaaabcbd,NaMnO2,True,False,mp-bcbd,True,True,0.006406114938959817,0.006406114938959817
+dev_126_charge,mp-aaabqyao,Mn7O12,True,False,mp-bqyao,True,True,1.1102230246251565e-16,1.1102230246251565e-16
+dev_126_discharge,mp-aaaabcct,NaMn7O12,True,False,mp-bcct,True,True,0.0,0.0
+dev_127_charge,mp-aaacujli,MnO2,True,False,mp-cujli,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_127_discharge,mp-aaacukdl,NaMnO2,True,False,mp-cukdl,True,True,0.0009881342564108664,0.031063538604393814
+dev_128_charge,mp-aaabwiuu,Mn21O40,True,False,mp-bwiuu,True,True,0.0,0.0
+dev_128_discharge,mp-aaabrhwn,Na9Mn21O40,True,False,mp-brhwn,True,True,0.0,0.0
+dev_129_charge,mp-aaabcrvc,Mn6P7O24,True,False,mp-bcrvc,True,True,0.0,0.0
+dev_129_discharge,mp-aaaaaygb,NaMn6P7O24,True,False,mp-ygb,True,True,0.0,0.0
+dev_130_charge,mp-aaaabnxs,MnPO4,True,False,mp-bnxs,True,True,0.0,0.0
+dev_130_discharge,mp-aaabsdsp,NaMnPO4,True,False,mp-bsdsp,True,True,0.0,0.0
+dev_131_charge,mp-aaachqey,Mn3P3O13,True,False,mp-chqey,True,True,0.0,0.0
+dev_131_discharge,mp-aaacfqdq,NaMn3P3O13,True,False,mp-cfqdq,True,True,0.0,0.0
+dev_132_charge,mp-aaachfws,Mn2P2O9,True,False,mp-chfws,True,True,0.0,0.0
+dev_132_discharge,mp-aaacknuo,NaMn2P2O9,True,False,mp-cknuo,True,True,0.0,0.0
+dev_133_charge,mp-aaabhhug,MnP2O7,True,False,mp-bhhug,True,True,0.0,0.0
+dev_133_discharge,mp-aaacqeli,Na2MnP2O7,True,False,mp-cqeli,True,True,0.0,0.0
+dev_134_charge,mp-aaabnsdu,Mn3(PO4)4,True,False,mp-bnsdu,True,True,0.0,0.0
+dev_134_discharge,mp-aaabsiec,Na6Mn3(PO4)4,True,False,mp-bsiec,True,True,0.0,0.0
+dev_135_charge,mp-aaabsgci,MnPO4,True,False,mp-bsgci,True,True,5.518707868468198e-08,5.518707868468198e-08
+dev_135_discharge,mp-aaaabapb,NaMnPO4,True,False,mp-bapb,True,True,0.0,0.0
+dev_136_charge,mp-aaaablir,Mn(PO3)3,True,False,mp-blir,True,True,0.0,0.0
+dev_136_discharge,mp-aaabrhvv,NaMn(PO3)3,True,False,mp-brhvv,True,True,0.0,0.0
+dev_137_charge,mp-aaabrsto,MnPO4,True,False,mp-brsto,True,True,0.0,0.0
+dev_137_discharge,mp-aaacqwrt,Na2Mn3(PO4)3,True,False,mp-cqwrt,True,True,0.0,0.0
+dev_138_charge,mp-aaaaaahi,ReO3,True,False,mp-hi,True,True,0.0,0.0
+dev_138_discharge,mp-aaacdpdz,NaReO3,False,False,mp-cdpdz,True,True,,
+dev_139_charge,mp-aaaablld,Ti(SiO3)2,True,False,mp-blld,True,True,0.0,0.0
+dev_139_discharge,mp-aaaaajor,NaTi(SiO3)2,True,False,mp-jor,True,True,0.0,0.0
+dev_140_charge,mp-aaabrbid,TiO2,True,False,mp-brbid,True,True,0.0,0.0
+dev_140_discharge,mp-aaaabrlc,NaTi2O4,True,False,mp-brlc,True,True,0.0066942727920835665,0.0066942727920835665
+dev_141_charge,mp-aaabwisj,TiO2,True,False,mp-bwisj,True,True,0.0,0.0
+dev_141_discharge,mp-aaabrcef,Na5Ti16O32,True,False,mp-brcef,True,True,0.0,0.0
+dev_142_charge,mp-aaabwizm,Na2Ti4O9,True,False,mp-bwizm,True,True,0.0,0.0
+dev_142_discharge,mp-aaabrcsp,Na13Ti24O54,True,False,mp-brcsp,True,True,0.0,0.0
+dev_143_charge,mp-aaabseea,V2O5,True,False,mp-bseea,True,True,0.0,0.0
+dev_143_discharge,mp-aaackrsf,NaV2O5,True,False,mp-ckrsf,True,True,0.0,0.0
+dev_144_charge,mp-aaabwirn,VO2,True,False,mp-bwirn,True,True,0.0,0.0
+dev_144_discharge,mp-aaabqvhn,NaV5O10,True,False,mp-bqvhn,True,True,0.0,0.0
+dev_145_charge,mp-aaabrmjb,V3O7,True,False,mp-brmjb,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_145_discharge,mp-aaabfslf,Na2V3O7,True,False,mp-bfslf,True,True,0.0,0.0
+dev_146_charge,mp-aaaablkh,V2O5,True,False,mp-blkh,True,True,3.055784980610099e-08,3.055784980610099e-08
+dev_146_discharge,mp-aaabrhps,NaV2O5,True,False,mp-brhps,True,True,0.06361438500068939,0.06361438500068939
+dev_147_charge,mp-aaabqvwm,NaV3O8,True,False,mp-bqvwm,True,True,0.04217916972060842,0.04217916972060842
+dev_147_discharge,mp-aaabrosv,Na4V3O8,True,False,mp-brosv,True,True,0.0,0.0
+dev_148_charge,mp-aaabrznn,V12O29,True,False,mp-brznn,True,True,0.0,0.0
+dev_148_discharge,mp-aaacoyfn,Na3V24O58,True,False,mp-coyfn,True,True,0.0,0.0
+dev_149_charge,mp-aaabvhrx,V2O5,True,False,mp-bvhrx,True,True,0.0,0.0
+dev_149_discharge,mp-aaabfxok,Na9V14O35,True,False,mp-bfxok,True,True,0.0,0.0
+dev_150_charge,mp-aaabwiuf,V9O22,True,False,mp-bwiuf,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_150_discharge,mp-aaabrhwm,Na5V36O88,True,False,mp-brhwm,True,True,0.0,0.0
+dev_151_charge,mp-aaaablin,V2O5,True,False,mp-blin,True,True,0.0,0.0
+dev_151_discharge,mp-aaabqwfy,NaV2O5,True,False,mp-bqwfy,True,True,0.0,0.0
+dev_152_charge,mp-aaabwisn,V6O11,True,False,mp-bwisn,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_152_discharge,mp-aaabfsvi,NaV6O11,True,False,mp-bfsvi,True,True,0.018970520122590262,0.024661713149753295
+dev_153_charge,mp-aaacptgr,VO2,True,False,mp-cptgr,True,True,4.440892098500626e-16,4.440892098500626e-16
+dev_153_discharge,mp-aaacvtqx,NaV2O4,True,False,mp-cvtqx,True,True,0.0,0.0
+dev_154_charge,mp-aaabxnli,V6O13,True,False,mp-bxnli,True,True,0.0,0.0
+dev_154_discharge,mp-aaabqwhv,Na2V6O13,True,False,mp-bqwhv,True,True,0.0,0.0
+dev_155_charge,mp-aaaablhn,V2O5,True,False,mp-blhn,True,True,0.0,0.0
+dev_155_discharge,mp-aaabshty,Na2V6O15,True,False,mp-bshty,True,True,0.0,0.0
+dev_156_charge,mp-aaaddbxb,VS2,True,False,mp-ddbxb,True,True,0.0,0.0
+dev_156_discharge,mp-aaaaapdh,NaVS2,True,False,mp-pdh,True,True,0.0,0.0
+dev_157_charge,mp-aaacfrhu,VS2,True,False,mp-cfrhu,True,True,2.220446049250313e-16,2.220446049250313e-16
+dev_157_discharge,mp-aaaaapdg,NaVS2,True,False,mp-pdg,True,True,0.002497786690898396,0.002785919752913202
+dev_158_charge,mp-aaaaaodt,VS2,True,False,mp-odt,True,True,0.0,0.0
+dev_158_discharge,mp-aaacewmo,NaVS2,True,False,mp-cewmo,True,True,0.0,0.0
+dev_159_charge,mp-aaaabugf,Mo15S19,True,False,mp-bugf,True,True,0.0,0.0
+dev_159_discharge,mp-aaacrqvm,Na17(Mo15S19)4,False,False,mp-crqvm,True,True,,
+dev_160_charge,mp-aaabgiyy,Mo15Se19,True,False,mp-bgiyy,True,True,0.0,0.0
+dev_160_discharge,mp-aaacqgtw,Na2Mo15Se19,False,False,mp-cqgtw,True,True,,
+dev_161_charge,mp-aaabgllq,Mo15Se19,True,False,mp-bgllq,True,True,3.2522451287597676e-08,3.2522451287597676e-08
+dev_161_discharge,mp-aaacrnav,Na3Mo15Se19,False,False,mp-crnav,True,True,,
+dev_162_charge,mp-aaaabfcn,Mo3Se4,True,False,mp-bfcn,True,True,0.0,0.0
+dev_162_discharge,mp-aaackvir,Na(Mo3Se4)2,False,False,mp-ckvir,True,True,,
+dev_163_charge,mp-aaacrktt,NdNb4O12,True,False,mp-crktt,True,True,0.0,0.0
+dev_163_discharge,mp-aaadikzc,NaNdNb4O12,False,False,mp-dikzc,True,True,,
+dev_164_charge,mp-aaaaazne,Nb2(PO4)3,True,False,mp-zne,True,True,0.0,0.0
+dev_164_discharge,mp-aaacrmgk,NaNb4(PO4)6,False,False,mp-crmgk,True,True,,
+dev_165_charge,mp-aaacrkjq,PrNb4O12,True,False,mp-crkjq,True,True,0.0,0.0
+dev_165_discharge,mp-aaadipqd,NaPrNb4O12,False,False,mp-dipqd,True,True,,
+dev_166_charge,mp-aaaaaovx,NbS2,True,False,mp-ovx,True,True,0.0,0.0
+dev_166_discharge,mp-aaaaalth,NaNbS2,False,False,mp-lth,True,True,,
+dev_167_charge,mp-aaacjawe,NbS2,True,False,mp-cjawe,True,True,0.0,0.0
+dev_167_discharge,mp-aaacrmxg,Na2(NbS2)3,False,False,mp-crmxg,True,True,,
+dev_168_charge,mp-aaacrmuu,Na(NbSe2)2,False,False,mp-crmuu,True,True,,
+dev_168_discharge,mp-aaacrmyc,Na2(NbSe2)3,False,False,mp-crmyc,True,True,,
+dev_169_charge,mp-aaaaadgx,NbSe2,True,False,mp-dgx,True,True,0.0,0.0
+dev_169_discharge,mp-aaaaaltj,NaNbSe2,False,False,mp-ltj,True,True,,
+dev_170_charge,mp-aaabrhtq,TiP2O7,True,False,mp-brhtq,True,True,0.0,0.0
+dev_170_discharge,mp-aaabfxdy,NaTiP2O7,True,False,mp-bfxdy,True,True,0.0,0.0
+dev_171_charge,mp-aaachgga,Ti3P3O13,True,False,mp-chgga,True,True,0.0,0.0
+dev_171_discharge,mp-aaacfrve,NaTi3P3O13,True,False,mp-cfrve,True,True,0.0,0.0
+dev_172_charge,mp-aaabrhuv,TiP2O7,True,False,mp-brhuv,True,True,0.0,0.0
+dev_172_discharge,mp-aaaaazvp,NaTiP2O7,True,False,mp-zvp,True,True,0.0,0.0
+dev_173_charge,mp-aaabsbtx,Ti2(PO4)3,True,False,mp-bsbtx,True,True,0.0,0.0
+dev_173_discharge,mp-aaabrhva,Na3Ti2(PO4)3,True,False,mp-brhva,True,True,0.0,0.0
+dev_174_charge,mp-aaabsetz,NaTi2(PO4)3,True,False,mp-bsetz,True,True,0.0,0.0
+dev_174_discharge,mp-aaabrhvw,Na11Ti8(PO4)12,True,False,mp-brhvw,True,True,0.0,0.0
+dev_175_charge,mp-aaabrfcs,NaV(PO4)2,True,False,mp-brfcs,True,True,0.0,0.0
+dev_175_discharge,mp-aaaabcvi,Na2V(PO4)2,True,False,mp-bcvi,True,True,0.0,0.0
+dev_176_charge,mp-aaaabmqu,V2(PO4)3,True,False,mp-bmqu,True,True,0.0,0.0
+dev_176_discharge,mp-aaabrhvn,Na3V2(PO4)3,True,False,mp-brhvn,True,True,0.0,0.0
+dev_177_charge,mp-aaaabccu,VPO5,True,False,mp-bccu,True,True,6.661338147750939e-16,6.661338147750939e-16
+dev_177_discharge,mp-aaabrmat,NaVPO5,True,False,mp-brmat,True,True,0.0,0.0
+dev_178_charge,mp-aaaablhj,VPO5,True,False,mp-blhj,True,True,0.0,0.0
+dev_178_discharge,mp-aaaabcnz,NaVPO5,True,False,mp-bcnz,True,True,0.0183184131309595,0.0183184131309595
+dev_179_charge,mp-aaachqex,V3P3O13,True,False,mp-chqex,True,True,0.0,0.0
+dev_179_discharge,mp-aaacfqfn,NaV3P3O13,True,False,mp-cfqfn,True,True,0.0,0.0
+dev_180_charge,mp-aaaabnge,VP2O7,True,False,mp-bnge,True,True,0.0,0.0
+dev_180_discharge,mp-aaaaazwh,NaVP2O7,True,False,mp-zwh,True,True,0.0,0.0
+dev_181_charge,mp-aaabsetn,NaV3P2O13,True,False,mp-bsetn,True,True,0.0,0.0
+dev_181_discharge,mp-aaabftnl,Na2V3P2O13,True,False,mp-bftnl,True,True,0.0,0.0
+dev_182_charge,mp-aaacyvul,V2P2O9,True,False,mp-cyvul,True,True,0.0,0.0
+dev_182_discharge,mp-aaackgnh,NaV2P2O9,True,False,mp-ckgnh,True,True,0.0,0.0
+dev_183_charge,mp-aaaabljt,VPO5,True,False,mp-bljt,True,True,0.0,0.0
+dev_183_discharge,mp-aaabrhpv,NaVPO5,True,False,mp-brhpv,True,True,0.0,0.0
+dev_184_charge,mp-aaaabmqa,V2(PO4)3,True,False,mp-bmqa,True,True,0.0,0.0
+dev_184_discharge,mp-aaabsetp,Na3V2(PO4)3,True,False,mp-bsetp,True,True,0.0,0.0
+dev_185_charge,mp-aaaablkw,VP2O7,True,False,mp-blkw,True,True,0.0,0.0
+dev_185_discharge,mp-aaabqvqg,NaVP2O7,True,False,mp-bqvqg,True,True,4.41569762641425e-05,4.41569762641425e-05
+O1_orderings-empty-Co,,Co1 O2,True,,,,True,0.04547010260579887,
+O3_orderings-AJT_b_w_vac-Co,,Na3 Co12 O24,True,,,,False,,
+P3_orderings-JLK_zeta2_w_vac-Co,,Na12 Co30 O60,True,,,,False,,
+P3_orderings-JLK_zeta3_w_vac-Co,,Na9 Co21 O42,True,,,,False,,
+P3_orderings-JLK_zeta_w_vac-Co,,Na6 Co12 O24,True,,,,True,,
+P3_orderings-JMAS_d-Co,,Na12 Co18 O36,True,,,,True,,
+O3_orderings-JMAS_e-Co,,Na6 Co6 O12,True,,,,True,,
+O3_orderings-empty-Cr,,Cr3 O6,True,,,,True,,
+O3_orderings-JLK_b_w_vac-Cr,,Na9 Cr24 O48,True,,,,False,,
+O3_orderings-AJT_g_w_vac-Cr,,Na6 Cr12 O24,True,,,,True,,
+O3_orderings-AJT_h_w_vac-Cr,,Na18 Cr30 O60,True,,,,False,,
+O3_orderings-full-Cr,,Na3 Cr3 O6,True,,,,True,1.558241082270143,
+O3_orderings-empty-Fe,,Fe3 O6,True,,,,True,,
+O3_orderings-AJT_d_w_vac-Fe,,Na3 Fe9 O18,True,,,,False,,
+O3_orderings-JLK_b_w_vac-Fe,,Na9 Fe24 O48,True,,,,False,,
+O3_orderings-AJT_g_w_vac-Fe,,Na6 Fe12 O24,True,,,,True,,
+O3_orderings-full-Fe,,Na3 Fe3 O6,True,,,,True,,
+O3_orderings-empty-Mn,,Mn3 O6,True,,,,True,0.021711254759435472,
+O3_orderings-AJT_d_w_vac-Mn,,Na3 Mn9 O18,True,,,,True,,
+O3_orderings-AJT_f_w_vac-Mn,,Na6 Mn15 O30,True,,,,False,,
+O3_orderings-XL_a-Mn,,Na10 Mn16 O32,True,,,,False,,
+O3_orderings-AJT_l_w_vac-Mn,,Na6 Mn9 O18,True,,,,False,,
+O3_orderings-AJT_q_w_vac-Mn,,Na21 Mn24 O48,True,,,,False,,
+O3_orderings-JMAS_e-Mn,,Na6 Mn6 O12,True,,,,True,,
+O3_orderings-empty-Ni,,Ni3 O6,True,,,,True,,
+O3_orderings-XC_a-Ni,,Na6 Ni18 O36,True,,,,False,,
+P3_orderings-JMAS_c-Ni,,Na6 Ni12 O24,True,,,,True,,
+P3_orderings-JMAS_d-Ni,,Na12 Ni18 O36,True,,,,False,,
+O3_orderings-JMAS_e-Ni,,Na6 Ni6 O12,True,,,,True,,
+O1_orderings-empty-Ti,,Ti1 O2,True,,,,True,0.011970645831703708,
+O3_orderings-AJT_a_w_vac-Ti,,Na3 Ti21 O42,True,,,,False,,
+O3_orderings-AJT_e_w_vac-Ti,,Na6 Ti18 O36,True,,,,True,,
+O3_orderings-AJT_f_w_vac-Ti,,Na6 Ti15 O30,True,,,,False,,
+P3_orderings-JLK_zeta_w_vac-Ti,,Na6 Ti12 O24,True,,,,True,,
+P3_orderings-JLK_zeta6_w_vac-Ti,,Na18 Ti33 O66,True,,,,False,,
+O3_orderings-AJT_h_w_vac-Ti,,Na18 Ti30 O60,True,,,,False,,
+O3_orderings-JLK_c_w_vac-Ti,,Na21 Ti30 O60,True,,,,False,,
+O3_orderings-AJT_n_w_vac-Ti,,Na9 Ti12 O24,True,,,,False,,
+O3_orderings-AJT_r_w_vac-Ti,,Na24 Ti27 O54,True,,,,False,,
+O3_orderings-full-Ti,,Na3 Ti3 O6,True,,,,True,,
+O3_orderings-empty-V,,V3 O6,True,,,,True,0.01167670004912913,
+O3_orderings-AJT_a_w_vac-V,,Na3 V21 O42,True,,,,False,,
+O3_orderings-AJT_b_w_vac-V,,Na3 V12 O24,True,,,,False,,
+O3_orderings-AJT_f_w_vac-V,,Na6 V15 O30,True,,,,False,,
+P3_orderings-JMAS_c-V,,Na6 V12 O24,True,,,,True,,
+O3_orderings-AJT_m_w_vac-V,,Na6 V9 O18,True,,,,False,,
+O3_orderings-AJT_o_w_vac-V,,Na9 V12 O24,True,,,,False,,
+O3_orderings-full-V,,Na3 V3 O6,True,,,,True,,
+O3_orderings-O3_empty-Co_Ni-elec_1,,Co6 Ni6 O24,True,,,,False,,
+P3_orderings-JLK_zeta2_w_vac-Co_Ni-elec_0,,Na12 Co15 Ni15 O60,True,,,,False,,
+P3_orderings-JLK_zeta3_w_vac-Co_Ni-elec_0,,Na18 Co21 Ni21 O84,True,,,,False,,
+P3_orderings-JLK_zeta_w_vac-Co_Ni-elec_0,,Na6 Co6 Ni6 O24,True,,,,False,,
+P3_orderings-JLK_delta_w_vac-Co_Ni-elec_1,,Na36 Co27 Ni27 O108,True,,,,False,,
+O3_orderings-AJT_o_w_vac-Co_Ni-elec_1,,Na9 Co6 Ni6 O24,True,,,,False,,
+O3_orderings-JLK_theta_5_w_vac-Co_Ni-elec_1,,Na15 Co9 Ni9 O36,True,,,,False,,
+O3_orderings-AJT_r_w_vac-Co_Ni-elec_1,,Na48 Co27 Ni27 O108,True,,,,False,,
+P3_orderings-P3_full-Co_Ni-elec_0,,Na12 Co6 Ni6 O24,True,,,,False,,
+P3_orderings-P3_empty-Fe_Co-elec_1,,Fe6 Co6 O24,True,,,,True,,
+O3_orderings-AJT_b_w_vac-Fe_Co-elec_1,,Na3 Fe6 Co6 O24,True,,,,False,,
+O3_orderings-XC_a-Fe_Co-elec_1,,Na6 Fe9 Co9 O36,True,,,,False,,
+P3_orderings-JLK_zeta3_w_vac-Fe_Co-elec_1,,Na18 Fe21 Co21 O84,True,,,,False,,
+O3_orderings-AJT_g_w_vac-Fe_Co-elec_1,,Na6 Fe6 Co6 O24,True,,,,False,,
+P3_orderings-JLK_eta_w_vac-Fe_Co-elec_0,,Na24 Fe21 Co21 O84,True,,,,False,,
+P3_orderings-JLK_delta_w_vac-Fe_Co-elec_1,,Na36 Fe27 Co27 O108,True,,,,False,,
+O3_orderings-JMAS_e-Fe_Co-elec_0,,Na6 Fe3 Co3 O12,True,,,,False,,
+O1_orderings-O1_empty-Fe_Ni-elec_1,,Fe6 Ni6 O24,True,,,,False,,
+O3_orderings-AJT_c_w_vac-Fe_Ni-elec_0,,Na3 Fe6 Ni6 O24,True,,,,False,,
+O3_orderings-JMAS_a-Fe_Ni-elec_1,,Na6 Fe9 Ni9 O36,True,,,,False,,
+P3_orderings-JLK_zeta3_w_vac-Fe_Ni-elec_1,,Na18 Fe21 Ni21 O84,True,,,,False,,
+P3_orderings-JMAS_c-Fe_Ni-elec_1,,Na6 Fe6 Ni6 O24,True,,,,False,,
+P3_orderings-JLK_zeta6_w_vac-Fe_Ni-elec_0,,Na36 Fe33 Ni33 O132,True,,,,False,,
+O3_orderings-AJT_k_w_vac-Fe_Ni-elec_0,,Na12 Fe9 Ni9 O36,True,,,,False,,
+O3_orderings-JLK_c_w_vac-Fe_Ni-elec_0,,Na21 Fe15 Ni15 O60,True,,,,False,,
+O3_orderings-JMAS_e-Fe_Ni-elec_1,,Na6 Fe3 Ni3 O12,True,,,,False,,
+O3_orderings-O3_empty-Mn_Co-elec_0,,Mn6 Co6 O24,True,,,,True,,
+O3_orderings-XC_a-Mn_Co-elec_0,,Na6 Mn9 Co9 O36,True,,,,False,,
+P3_orderings-JMAS_c-Mn_Co-elec_1,,Na6 Mn6 Co6 O24,True,,,,False,,
+P3_orderings-JMAS_d-Mn_Co-elec_1,,Na12 Mn9 Co9 O36,True,,,,False,,
+O3_orderings-AJT_q_w_vac-Mn_Co-elec_0,,Na21 Mn12 Co12 O48,True,,,,False,,
+O3_orderings-JMAS_e-Mn_Co-elec_1,,Na6 Mn3 Co3 O12,True,,,,False,,
+O3_orderings-O3_empty-Mn_Fe-elec_0,,Mn6 Fe6 O24,True,,,,True,,
+O3_orderings-XC_a-Mn_Fe-elec_0,,Na6 Mn9 Fe9 O36,True,,,,False,,
+P3_orderings-JLK_zeta_w_vac-Mn_Fe-elec_0,,Na6 Mn6 Fe6 O24,True,,,,False,,
+O3_orderings-XL_a-Mn_Fe-elec_0,,Na10 Mn8 Fe8 O32,True,,,,False,,
+O3_orderings-AJT_n_w_vac-Mn_Fe-elec_0,,Na9 Mn6 Fe6 O24,True,,,,False,,
+O3_orderings-O3_full-Mn_Fe-elec_0,,Na12 Mn6 Fe6 O24,True,,,,False,,
+O3_orderings-O3_empty-Mn_Ni-elec_1,,Mn6 Ni6 O24,True,,,,False,,
+O3_orderings-XC_a-Mn_Ni-elec_0,,Na6 Mn9 Ni9 O36,True,,,,False,,
+P3_orderings-JMAS_c-Mn_Ni-elec_0,,Na6 Mn6 Ni6 O24,True,,,,False,,
+P3_orderings-JMAS_d-Mn_Ni-elec_0,,Na12 Mn9 Ni9 O36,True,,,,False,,
+O3_orderings-JLK_c_w_vac-Mn_Ni-elec_1,,Na21 Mn15 Ni15 O60,True,,,,False,,
+O3_orderings-AJT_o_w_vac-Mn_Ni-elec_0,,Na9 Mn6 Ni6 O24,True,,,,False,,
+O3_orderings-AJT_q_w_vac-Mn_Ni-elec_0,,Na21 Mn12 Ni12 O48,True,,,,False,,
+O3_orderings-JMAS_e-Mn_Ni-elec_1,,Na6 Mn3 Ni3 O12,True,,,,True,,
+O3_orderings-O3_empty-Ti_Co-elec_0,,Ti6 Co6 O24,True,,,,False,,
+O3_orderings-JMAS_a-Ti_Co-elec_1,,Na6 Ti9 Co9 O36,True,,,,False,,
+O3_orderings-XC_b-Ti_Co-elec_0,,Na6 Ti6 Co6 O24,True,,,,False,,
+O3_orderings-JLK_theta_5_w_vac-Ti_Co-elec_0,,Na15 Ti9 Co9 O36,True,,,,False,,
+O3_orderings-JMAS_e-Ti_Co-elec_1,,Na6 Ti3 Co3 O12,True,,,,False,,
+O3_orderings-O3_empty-Ti_Fe-elec_1,,Ti6 Fe6 O24,True,,,,True,,
+O3_orderings-XC_a-Ti_Fe-elec_1,,Na6 Ti9 Fe9 O36,True,,,,False,,
+P3_orderings-JLK_zeta_w_vac-Ti_Fe-elec_0,,Na6 Ti6 Fe6 O24,True,,,,True,,
+P3_orderings-JMAS_d-Ti_Fe-elec_1,,Na12 Ti9 Fe9 O36,True,,,,False,,
+O3_orderings-AJT_n_w_vac-Ti_Fe-elec_1,,Na9 Ti6 Fe6 O24,True,,,,False,,
+O3_orderings-JMAS_e-Ti_Fe-elec_1,,Na6 Ti3 Fe3 O12,True,,,,False,,
+O3_orderings-O3_empty-Ti_Mn-elec_0,,Ti6 Mn6 O24,True,,,,True,,
+O3_orderings-AJT_b_w_vac-Ti_Mn-elec_1,,Na3 Ti6 Mn6 O24,True,,,,False,,
+P3_orderings-JMAS_c-Ti_Mn-elec_1,,Na6 Ti6 Mn6 O24,True,,,,False,,
+O3_orderings-JLK_theta_4_w_vac-Ti_Mn-elec_1,,Na24 Ti15 Mn15 O60,True,,,,False,,
+O3_orderings-AJT_r_w_vac-Ti_Mn-elec_1,,Na48 Ti27 Mn27 O108,True,,,,False,,
+O3_orderings-JMAS_e-Ti_Mn-elec_0,,Na6 Ti3 Mn3 O12,True,,,,False,,
+O1_orderings-O1_empty-Ti_Ni-elec_1,,Ti6 Ni6 O24,True,,,,False,,
+O3_orderings-AJT_b_w_vac-Ti_Ni-elec_1,,Na3 Ti6 Ni6 O24,True,,,,False,,
+O3_orderings-AJT_e_w_vac-Ti_Ni-elec_0,,Na6 Ti9 Ni9 O36,True,,,,False,,
+P3_orderings-JMAS_c-Ti_Ni-elec_0,,Na6 Ti6 Ni6 O24,True,,,,False,,
+P3_orderings-JMAS_d-Ti_Ni-elec_1,,Na12 Ti9 Ni9 O36,True,,,,False,,
+O3_orderings-JMAS_e-Ti_Ni-elec_0,,Na6 Ti3 Ni3 O12,True,,,,True,,

@@ -1,0 +1,3 @@
+# Endpoint sensitivity after inspecting experiment 015
+
+The mean selector missed the lowest DFT endpoint at x = 1 in Co–Ni. Its first choice and the second in-plane transition-metal arrangement for that same Na ordering differed by about 0.225 eV per formula unit in DFT. As an exploratory check, reserve the third and fourth slots for the alternate arrangement of each selected endpoint. Fill the remaining slots in the original mean ranking order, skipping repeats. Keep all budgets and systems. This variant is specific to the [Ewald-ranked pairs in the source](https://github.com/caneparesearch/project_NLO_DFT#4-systems-covered) and needs independent testing.

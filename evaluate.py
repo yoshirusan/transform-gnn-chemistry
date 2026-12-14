@@ -7,7 +7,7 @@ Protocol
   average voltages from Materials Project electrode entries -- NOT experiment).
 * Locked test: clean_data/locked_test_ids.json (seed 12345, ~20% of chemsys,
   stratified by family).  Excluded from ALL development here.  Evaluated once
-  at the very end by experiments/900_locked_test.py.
+  by the historical experiments/final_eval.py.
 * Development CV: 10 repeats x 5 folds, groups = chemsys, fold seeds 0..9
   (identical for every experiment -> paired comparisons are exact).
 * LOFO: leave-one-family-out on the development set.
@@ -17,7 +17,8 @@ Protocol
 model_fn contract:  model_fn(X_tr, y_tr) -> object with .predict(X)
 (so imputers/scalers/feature selectors/inner validation can live inside).
 """
-import json, os, sys, time
+import hashlib, json, os, time
+from pathlib import Path
 import numpy as np, pandas as pd
 from sklearn.dummy import DummyRegressor
 from sklearn.metrics import mean_absolute_error, r2_score
@@ -26,24 +27,29 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 TARGET = "average_voltage"
 N_REPEATS, N_FOLDS = 10, 5
 RULE4_MAE, RULE4_REPEATS = 0.01, 8
+LOCK_SHA256 = "09aeae6b7a519cebda15768bc0ade6360e3901ad30153eefb1f03e2c237a767d"
 
 # ----------------------------------------------------------------- data -----
 def load_electrodes():
     df = pd.read_csv(os.path.join(ROOT, "clean_data/na_electrodes_clean.csv")).reset_index(drop=True)
-    docs = json.load(open(os.path.join(ROOT, "clean_data/na_electrodes_clean.json")))
-    assert len(docs) == len(df)
-    for d, bf, v in zip(docs, df.battery_formula, df[TARGET]):
-        assert d["battery_formula"] == bf and abs(d["average_voltage"] - v) < 1e-6
+    docs = json.loads((Path(ROOT) / "clean_data/na_electrodes_clean.json").read_bytes())
+    for i, (d, row) in enumerate(zip(docs, df.itertuples(), strict=True)):
+        keys = ("battery_formula", "id_charge", "id_discharge")
+        if any(d[k] != getattr(row, k) for k in keys) or not np.isclose(
+            d[TARGET], getattr(row, TARGET), atol=1e-6, rtol=0
+        ):
+            raise ValueError(f"CSV and electrode JSON disagree at row {i}")
     return df, docs
 
 def locked_split(df):
-    p = os.path.join(ROOT, "clean_data/locked_test_ids.json")
-    if not os.path.exists(p):
-        return np.zeros(len(df), bool)          # no split yet
-    payload = json.load(open(p))
-    mask = np.zeros(len(df), bool)
-    mask[payload["test_indices"]] = True
-    assert mask.sum() == payload["n_test"]
+    raw = (Path(ROOT) / "clean_data/locked_test_ids.json").read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(raw).hexdigest() != LOCK_SHA256:
+        raise ValueError("Unrecognized locked split. Restore the committed manifest.")
+    payload = json.loads(raw)
+    mask = df.chemsys.isin(payload["test_chemsys"]).to_numpy()
+    if (len(df) != payload["n_total"] or np.flatnonzero(mask).tolist() != payload["test_indices"]
+            or df.loc[mask, "battery_formula"].tolist() != [r["battery_formula"] for r in payload["test_rows"]]):
+        raise ValueError("Electrodes or chemical systems do not match the frozen split")
     return mask
 
 def dev_frame(df):
@@ -60,19 +66,13 @@ def grouped_folds(groups, seed, n_folds=N_FOLDS):
     ids = np.array([fold_of[g] for g in groups])
     return [(np.where(ids != k)[0], np.where(ids == k)[0]) for k in range(n_folds)]
 
-ALL_FOLDS = None
-def all_folds(groups):
-    global ALL_FOLDS
-    groups = np.asarray(groups)
-    key = (groups.tobytes(), len(groups))
-    if ALL_FOLDS is None or ALL_FOLDS[0] != key:
-        ALL_FOLDS = (key, [grouped_folds(groups, seed=r) for r in range(N_REPEATS)])
-    return ALL_FOLDS[1]
+def all_folds(groups, n_repeats=N_REPEATS):
+    return [grouped_folds(np.asarray(groups), seed=r) for r in range(n_repeats)]
 
 # ----------------------------------------------------------------- CV -------
 def cv_predict(model_fn, X, y, groups, n_repeats=N_REPEATS):
     """Returns (per-repeat MAE array, OOF matrix [n_repeats, n], R2 array)."""
-    folds = all_folds(groups)
+    folds = all_folds(groups, n_repeats)
     maes, r2s = [], []
     oof = np.zeros((n_repeats, len(y)))
     for r in range(n_repeats):

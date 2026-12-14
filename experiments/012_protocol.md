@@ -1,0 +1,8 @@
+# Experiment 012 analysis plan
+
+Recorded after inspecting published schemas and cell sizes and before scoring external predictions. This is a local analysis plan, not a public preregistration.
+
+- Use every system in the two published ground-state tables from [Choi and colleagues](https://github.com/caneparesearch/project_NLO_DFT/tree/0c1754861f4a4151f7283ea0c2c2399c95d7c970/data). Use their [sodium reference](https://github.com/caneparesearch/project_NLO_DFT/blob/0c1754861f4a4151f7283ea0c2c2399c95d7c970/figures/codes/Figure2.py) of −1.31 eV. Score the x = 0 to 1 average voltage for each system as the primary endpoint. Score adjacent ground-state steps separately, including narrow intervals. Do not remove outliers or apply the development voltage filter.
+- Compare CHGNet 0.3.0, MACE-MP-0b2 small and an unweighted voltage mean. Compute a bcc sodium minimum for each potential on the same 61-point grid as experiment 011. No training, voltage offset fitting or model selection on the external set.
+- Compare known DFT-relaxed endpoints against a generated fully sodiated O3 prototype with the same known charged endpoint. For each potential relax ideal and symmetry-broken starts and select the lowest-energy converged result. Report coverage and failures. This tests a known layered-oxide family with known target stoichiometry. It is not a general crystal generator.
+- Report MAE, signed bias and RMSE. Bootstrap whole transition-metal systems for paired error differences. Also compare the two potentials on the 160 development pairs and check pretraining data for overlap. Do not evaluate or retune on the historical locked split.

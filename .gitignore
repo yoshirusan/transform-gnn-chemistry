@@ -1,5 +1,14 @@
 mp_data_na/
+.venv/
+.venv-mace/
+.pytest_cache/
 cache/
+tmp/pdfs/
+Papers/
+Papers_summary/
+digest*.txt
+.env
+.env.*
 *.pyc
 __pycache__/
 .ipynb_checkpoints/

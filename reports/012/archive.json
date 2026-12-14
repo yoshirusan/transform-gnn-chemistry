@@ -1,0 +1,7 @@
+{
+  "url": "https://s3.us-east-1.amazonaws.com/materialsproject-contribs/MPtrj_2022_9/format=parquet/MPtrj-2022.9_full.parquet",
+  "etag": "\"83b247a6f8464a69769f969013e39497-292\"",
+  "n_frames": 1580484,
+  "unique_ids": 145923,
+  "pyarrow": "26.0.1"
+}

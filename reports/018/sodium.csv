@@ -1,0 +1,2 @@
+frame,nsites,volume,formula_pretty,chemsys,symbol,number,functional,energy,cohesive_energy_per_atom,corrected_cohesive_energy_per_atom,material_id,task_id,calcs_reversed_index,ionic_step_index,key,x,system,atoms_per_unit,mp,compatibility,volume_ratio,rms,max_distance
+534531,1,36.32429261931994,Na,Na,Im-3m,229,PBE,-1.3112556,-1.0827586,-1.0827586,mp-ex,mp-ex,0.0,2.0,Na,,,1.0,-1.3112556,0.0,,,

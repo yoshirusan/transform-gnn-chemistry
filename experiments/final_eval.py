@@ -14,7 +14,7 @@ from features_lib import cached, comp_features, oxi_features, struct_features, r
 
 sys.path.insert(0, os.path.join(ROOT, "experiments"))
 from importlib import import_module
-best_mod = import_module("009_ensemble")   # exposes make_model + X
+best_mod = import_module("009_ensemble")   # historical model factory
 
 df, docs = load_electrodes()
 A, _ = cached("A_comp", lambda: comp_features(df))
@@ -82,8 +82,8 @@ print(f"\nBEST improvement over composition baseline: {mae_base - mae_b:+.4f} V"
 out = test[["battery_formula", "chemsys", "family", TARGET]].copy()
 out["pred_best"] = p_best
 out["pred_baseline"] = pb
-out["abs_err_best"] = (p_best - yte)
-out["abs_err_base"] = (pb - yte)
+out["abs_err_best"] = np.abs(p_best - yte)
+out["abs_err_base"] = np.abs(pb - yte)
 out.to_csv(os.path.join(ROOT, "cache/final_test_predictions.csv"), index=False)
 summary = dict(best="009_abcrv_vote", n_test=len(test),
                best_mae=float(mae_b), best_ci=[float(ci_b[0]), float(ci_b[1])], best_r2=float(r2_b),

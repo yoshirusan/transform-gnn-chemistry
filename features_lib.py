@@ -1,8 +1,8 @@
 """Feature builders, each cached to cache/features/{key}.npz.
 
-All features are computed from structure / composition / formula only:
-no stability, energies, capacities, or voltage-derived quantities.
-Charged structure = host_structure (framework, charge side).
+Historical features computed from structure / composition / formula only.
+For balanced CHGNet energies use endpoints.py. The historical approximation
+host_structure = charged structure can omit residual Na.
 Discharged structure = looked up by id_discharge in na_materials_clean.json
 when available; otherwise built by Na insertion into the largest voids.
 """
@@ -412,12 +412,10 @@ def gnn_features(docs, side="charge"):
     return np.array(rows, float), names
 
 # ------------------------------------------------------------- set V --------
-# CHGNet charge->discharge energy physics.  Voltage is (minus) the free-energy
-# change per transferred Na; a frozen pretrained GNN gives an independent
-# estimate (NOT the DFT label).  Discharge structure real (MP) or Na-inserted.
+# Historical features for reproducing 007-010 only. CHGNet emits eV/atom,
+# so these legacy ratios are NOT physical reaction energies.
 def chgnet_energy_features(docs):
-    import warnings
-    warnings.filterwarnings("ignore")
+    """Legacy V descriptors. See endpoints.endpoint_features for corrected values."""
     from chgnet.model import CHGNet
     dis = load_discharge_structures(docs)
     model = CHGNet.load()

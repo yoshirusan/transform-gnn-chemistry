@@ -1,0 +1,16 @@
+metal,model,n,rho,best_dft,best_pred
+Co,chgnet,4,1.0,Fe_Co,Fe_Co
+Co,mace,4,1.0,Fe_Co,Fe_Co
+Co,mean,4,1.0,Fe_Co,Fe_Co
+Fe,chgnet,4,1.0,Fe_Ni,Fe_Ni
+Fe,mace,4,1.0,Fe_Ni,Fe_Ni
+Fe,mean,4,1.0,Fe_Ni,Fe_Ni
+Mn,chgnet,4,1.0,Mn_Ni,Mn_Ni
+Mn,mace,4,1.0,Mn_Ni,Mn_Ni
+Mn,mean,4,1.0,Mn_Ni,Mn_Ni
+Ni,chgnet,4,0.7999999999999999,Ti_Ni,Fe_Ni
+Ni,mace,4,0.7999999999999999,Ti_Ni,Fe_Ni
+Ni,mean,4,0.7999999999999999,Ti_Ni,Fe_Ni
+Ti,chgnet,4,1.0,Ti_Ni,Ti_Ni
+Ti,mace,4,0.7999999999999999,Ti_Ni,Ti_Ni
+Ti,mean,4,0.7999999999999999,Ti_Ni,Ti_Ni
